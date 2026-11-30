@@ -2,6 +2,10 @@
   "edition": "macro",
   "history": [
     {
+      "as_of": "2026-11-27",
+      "file": "history/2026-11-27.json"
+    },
+    {
       "as_of": "2026-11-20",
       "file": "history/2026-11-20.json"
     },

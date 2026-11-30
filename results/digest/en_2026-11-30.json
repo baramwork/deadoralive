@@ -1,0 +1,255 @@
+{
+  "edition": "en",
+  "as_of": "2026-11-30",
+  "tally": {
+    "ALIVE": 5,
+    "FADING": 14,
+    "DEAD": 52,
+    "TOO FEW TRADES": 17
+  },
+  "first_week": false,
+  "prev_as_of": "2026-11-23",
+  "flips": [
+    {
+      "strategy_id": "dca_bot",
+      "strategy_name": "DCA bot (3Commas-style safety orders)",
+      "params": "sostep1.5",
+      "asset": "ETHUSD",
+      "timeframe": "4h",
+      "from": "ALIVE",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "ema_cross",
+      "strategy_name": "EMA crossover",
+      "params": "12-26",
+      "asset": "BTCUSD",
+      "timeframe": "1d",
+      "from": "DEAD",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "params": "range20-grid20",
+      "asset": "BTCUSD",
+      "timeframe": "4h",
+      "from": "DEAD",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "ichimoku_cloud",
+      "strategy_name": "Ichimoku cloud breakout",
+      "params": "9-26-52",
+      "asset": "ETHUSD",
+      "timeframe": "4h",
+      "from": "FADING",
+      "to": "DEAD"
+    }
+  ],
+  "biggest_fee_drag": {
+    "strategy_id": "dca_bot",
+    "strategy_name": "DCA bot (3Commas-style safety orders)",
+    "type": "lotsim",
+    "params": "sostep1.5",
+    "asset": "ETHUSD",
+    "timeframe": "1d",
+    "as_of": "2026-11-29",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": 106.55661857091512,
+      "cagr": 0.8996452789465224,
+      "bh_return": 10.340154131582706,
+      "n_trades": 769,
+      "win_rate": 100.0,
+      "profit_factor": "inf",
+      "mdd": 73.22337717446973,
+      "bh_mdd": 94.01276737099033,
+      "sharpe": 1.7419728613502317,
+      "exposure": 71.1010898158587,
+      "max_consec_loss": 0,
+      "avg_trade_return": 0.013984999999999905,
+      "max_deal_dd": 0.9036057580011099
+    },
+    "oos": {
+      "total_return": 23.656897833671703,
+      "cagr": 3.9546974427681993,
+      "bh_return": -0.5386377263671706,
+      "n_trades": 613,
+      "win_rate": 100.0,
+      "profit_factor": "inf",
+      "mdd": 0.39760184969014345,
+      "bh_mdd": 67.590690740434,
+      "sharpe": 19.918908425544323,
+      "exposure": 16.142270861833104,
+      "max_consec_loss": 0,
+      "avg_trade_return": 0.0139849999999999,
+      "fee_drag": 6.7400856276438965,
+      "max_deal_dd": 0.2401094146687418
+    },
+    "suspicious": true,
+    "robustness": {
+      "grid": [
+        {
+          "params": "so_step_pct=1.125",
+          "oos_pf": 18.378599953402965,
+          "oos_n_trades": 501
+        },
+        {
+          "params": "so_step_pct=1.5",
+          "oos_pf": "inf",
+          "oos_n_trades": 613
+        },
+        {
+          "params": "so_step_pct=1.875",
+          "oos_pf": 10.51184250604398,
+          "oos_n_trades": 360
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "en"
+  },
+  "best_pf": {
+    "strategy_id": "dca_bot_sl",
+    "strategy_name": "DCA bot with stop-loss (3Commas-style)",
+    "type": "lotsim",
+    "params": "sostep2.5-sl15",
+    "asset": "ETHUSD",
+    "timeframe": "1d",
+    "as_of": "2026-11-29",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": 162.8052054407912,
+      "cagr": 1.0124798156962513,
+      "bh_return": 10.340154131582706,
+      "n_trades": 2247,
+      "win_rate": 98.75389408099689,
+      "profit_factor": 7.347108054358581,
+      "mdd": 42.26088720779151,
+      "bh_mdd": 94.01276737099033,
+      "sharpe": 2.901431630058171,
+      "exposure": 15.558060879368659,
+      "max_consec_loss": 2,
+      "avg_trade_return": 0.011930981308411116,
+      "max_deal_dd": 0.44696899753932545
+    },
+    "oos": {
+      "total_return": 3.8202838110689523,
+      "cagr": 1.1931537910011176,
+      "bh_return": -0.5386377263671706,
+      "n_trades": 560,
+      "win_rate": 99.46428571428572,
+      "profit_factor": 17.212783117887405,
+      "mdd": 12.256562500000001,
+      "bh_mdd": 67.590690740434,
+      "sharpe": 5.391626434232795,
+      "exposure": 23.392612859097127,
+      "max_consec_loss": 1,
+      "avg_trade_return": 0.013101955357142755,
+      "fee_drag": 2.1282396348121146,
+      "max_deal_dd": 0.2243901884302286
+    },
+    "suspicious": true,
+    "robustness": {
+      "grid": [
+        {
+          "params": "so_step_pct=1.875",
+          "oos_pf": 17.985349685117523,
+          "oos_n_trades": 585
+        },
+        {
+          "params": "so_step_pct=2.5",
+          "oos_pf": 17.212783117887405,
+          "oos_n_trades": 560
+        },
+        {
+          "params": "so_step_pct=3.125",
+          "oos_pf": 12.028861451773192,
+          "oos_n_trades": 523
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "en"
+  },
+  "worst_pf": {
+    "strategy_id": "grid_bot",
+    "strategy_name": "Grid bot (Pionex-style spot grid)",
+    "type": "lotsim",
+    "params": "range10-grid20",
+    "asset": "ETHUSD",
+    "timeframe": "1d",
+    "as_of": "2026-11-29",
+    "verdict": "DEAD",
+    "is": {
+      "total_return": -0.9134020781592507,
+      "cagr": -0.28507309553481097,
+      "bh_return": 10.340154131582706,
+      "n_trades": 4760,
+      "win_rate": 78.52941176470588,
+      "profit_factor": 0.512127274587938,
+      "mdd": 91.72643761733603,
+      "bh_mdd": 94.01276737099033,
+      "sharpe": -1.4294320776477532,
+      "exposure": 58.173618940248026,
+      "max_consec_loss": 20,
+      "avg_trade_return": -0.009729952219050769,
+      "max_deal_dd": null
+    },
+    "oos": {
+      "total_return": -0.5029425168421526,
+      "cagr": -0.2946397780542277,
+      "bh_return": -0.5386377263671706,
+      "n_trades": 1125,
+      "win_rate": 76.08888888888889,
+      "profit_factor": 0.38318393487990876,
+      "mdd": 51.67828160714911,
+      "bh_mdd": 67.590690740434,
+      "sharpe": -2.13856786958792,
+      "exposure": 61.42270861833106,
+      "max_consec_loss": 10,
+      "avg_trade_return": -0.012119652564394947,
+      "fee_drag": 0.05920399547527111,
+      "max_deal_dd": null
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "range_pct=7.5",
+          "oos_pf": 0.3393851288336134,
+          "oos_n_trades": 1450
+        },
+        {
+          "params": "range_pct=10.0",
+          "oos_pf": 0.38318393487990876,
+          "oos_n_trades": 1125
+        },
+        {
+          "params": "range_pct=12.5",
+          "oos_pf": 0.5289215660305931,
+          "oos_n_trades": 834
+        }
+      ],
+      "share_pf_ge_1": 0.0,
+      "n_pass": 0,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "en"
+  },
+  "n_rows": 140,
+  "title": "Week of 2026-11-30: 5 alive / 14 fading / 52 dead \u2014 what changed",
+  "markdown": "# Week of 2026-11-30: 5 alive / 14 fading / 52 dead \u2014 what changed\n\n- This run covers 140 strategy/asset/timeframe rows: 5 ALIVE, 14 FADING, 52 DEAD, 17 with too few trades.\n- 4 verdict(s) changed since the 2026-11-23 run.\n- Among rows with at least 30 out-of-sample trades, the highest was 17.21 (DCA bot with stop-loss (3Commas-style) (sostep2.5-sl15) on ETHUSD 1d); the lowest was 0.38 (Grid bot (Pionex-style spot grid) (range10-grid20) on ETHUSD 1d).\n\n## Verdict changes\n- DCA bot (3Commas-style safety orders) (sostep1.5) on ETHUSD 4h: ALIVE -> DEAD\n- EMA crossover (12-26) on BTCUSD 1d: DEAD -> FADING\n- Grid bot (Pionex-style spot grid) (range20-grid20) on BTCUSD 4h: DEAD -> FADING\n- Ichimoku cloud breakout (9-26-52) on ETHUSD 4h: FADING -> DEAD\n\nBiggest fee drag: 674.0% on DCA bot (3Commas-style safety orders) (sostep1.5) on ETHUSD 1d.\n\nThis digest restates numbers already published on the site; it is not investment advice.",
+  "html_body": "<ul><li>This run covers 140 strategy/asset/timeframe rows: 5 ALIVE, 14 FADING, 52 DEAD, 17 with too few trades.</li><li>4 verdict(s) changed since the 2026-11-23 run.</li><li>Among rows with at least 30 out-of-sample trades, the highest was 17.21 (DCA bot with stop-loss (3Commas-style) (sostep2.5-sl15) on ETHUSD 1d); the lowest was 0.38 (Grid bot (Pionex-style spot grid) (range10-grid20) on ETHUSD 1d).</li></ul><h2>Verdict changes</h2><ul><li>DCA bot (3Commas-style safety orders) (sostep1.5) on ETHUSD 4h: ALIVE &rarr; DEAD</li><li>EMA crossover (12-26) on BTCUSD 1d: DEAD &rarr; FADING</li><li>Grid bot (Pionex-style spot grid) (range20-grid20) on BTCUSD 4h: DEAD &rarr; FADING</li><li>Ichimoku cloud breakout (9-26-52) on ETHUSD 4h: FADING &rarr; DEAD</li></ul><p><strong>Biggest fee drag:</strong> 674.0% on DCA bot (3Commas-style safety orders) (sostep1.5) on ETHUSD 1d.</p>"
+}
