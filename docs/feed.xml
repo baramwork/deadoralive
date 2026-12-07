@@ -5,6 +5,14 @@
   <link>https://getjogak-sketch.github.io/deadoralive</link>
   <description>Weekly, plain-numbers digest of what changed in this week&#x27;s strategy backtest run.</description>
   <item>
+    <title>Week of 2026-12-07: 5 alive / 12 fading / 54 dead — what changed</title>
+    <link>https://getjogak-sketch.github.io/deadoralive/digest/2026-12-07.html</link>
+    <guid isPermaLink="true">https://getjogak-sketch.github.io/deadoralive/digest/2026-12-07.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Week of 2026-12-07: 5 alive / 12 fading / 54 dead — what changed</description>
+    <content:encoded><![CDATA[<ul><li>This run covers 140 strategy/asset/timeframe rows: 5 ALIVE, 12 FADING, 54 DEAD, 17 with too few trades.</li><li>5 verdict(s) changed since the 2026-11-30 run.</li><li>Among rows with at least 30 out-of-sample trades, the highest was 17.24 (DCA bot with stop-loss (3Commas-style) (sostep2.5-sl15) on ETHUSD 1d); the lowest was 0.34 (Grid bot (Pionex-style spot grid) (range10-grid20) on ETHUSD 1d).</li></ul><h2>Verdict changes</h2><ul><li>EMA crossover (12-26) on BTCUSD 1d: FADING &rarr; DEAD</li><li>Grid bot (Pionex-style spot grid) (range20-grid20) on BTCUSD 1d: FADING &rarr; DEAD</li><li>Grid bot (Pionex-style spot grid) (range20-grid20) on BTCUSD 4h: FADING &rarr; DEAD</li><li>Grid bot (Pionex-style spot grid) (range30-grid20) on BTCUSD 4h: ALIVE &rarr; DEAD</li><li>SMA crossover (20-100) on ETHUSD 4h: FADING &rarr; DEAD</li></ul><p><strong>Biggest fee drag:</strong> 687.6% on DCA bot (3Commas-style safety orders) (sostep1.5) on ETHUSD 1d.</p>]]></content:encoded>
+  </item>
+  <item>
     <title>Week of 2026-11-30: 5 alive / 14 fading / 52 dead — what changed</title>
     <link>https://getjogak-sketch.github.io/deadoralive/digest/2026-11-30.html</link>
     <guid isPermaLink="true">https://getjogak-sketch.github.io/deadoralive/digest/2026-11-30.html</guid>

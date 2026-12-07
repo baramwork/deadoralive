@@ -1,0 +1,336 @@
+{
+  "edition": "ko",
+  "as_of": "2026-12-07",
+  "tally": {
+    "ALIVE": 4,
+    "FADING": 23,
+    "DEAD": 43,
+    "TOO FEW TRADES": 18
+  },
+  "first_week": false,
+  "prev_as_of": "2026-11-30",
+  "flips": [
+    {
+      "strategy_id": "above_sma",
+      "strategy_name": "Price above SMA",
+      "params": "n200",
+      "asset": "KRW-BTC",
+      "timeframe": "4h",
+      "from": "ALIVE",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "above_sma",
+      "strategy_name": "Price above SMA",
+      "params": "n50",
+      "asset": "KRW-ETH",
+      "timeframe": "4h",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "bb_breakout",
+      "strategy_name": "Bollinger breakout",
+      "params": "20-2",
+      "asset": "KRW-ETH",
+      "timeframe": "4h",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "dca_bot",
+      "strategy_name": "DCA bot (3Commas-style safety orders)",
+      "params": "sostep1.5",
+      "asset": "KRW-BTC",
+      "timeframe": "4h",
+      "from": "ALIVE",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "dca_bot",
+      "strategy_name": "DCA bot (3Commas-style safety orders)",
+      "params": "sostep1.5",
+      "asset": "KRW-ETH",
+      "timeframe": "4h",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "dip_3down",
+      "strategy_name": "Buy the dip (3 down closes)",
+      "params": "fixed",
+      "asset": "KRW-ETH",
+      "timeframe": "1d",
+      "from": "ALIVE",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "donchian",
+      "strategy_name": "Donchian/Turtle breakout",
+      "params": "20-10",
+      "asset": "KRW-BTC",
+      "timeframe": "4h",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "donchian",
+      "strategy_name": "Donchian/Turtle breakout",
+      "params": "20-10",
+      "asset": "KRW-ETH",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "donchian",
+      "strategy_name": "Donchian/Turtle breakout",
+      "params": "20-10",
+      "asset": "KRW-ETH",
+      "timeframe": "4h",
+      "from": "ALIVE",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "ema_9_21",
+      "strategy_name": "EMA 9/21 crossover",
+      "params": "9-21",
+      "asset": "KRW-BTC",
+      "timeframe": "4h",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "sma_cross",
+      "strategy_name": "SMA crossover",
+      "params": "10-50",
+      "asset": "KRW-ETH",
+      "timeframe": "4h",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "sma_cross",
+      "strategy_name": "SMA crossover",
+      "params": "20-100",
+      "asset": "KRW-ETH",
+      "timeframe": "4h",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "supertrend",
+      "strategy_name": "Supertrend",
+      "params": "10-3",
+      "asset": "KRW-BTC",
+      "timeframe": "4h",
+      "from": "FADING",
+      "to": "DEAD"
+    }
+  ],
+  "biggest_fee_drag": {
+    "strategy_id": "dca_bot",
+    "strategy_name": "DCA bot (3Commas-style safety orders)",
+    "type": "lotsim",
+    "params": "sostep1.5",
+    "asset": "KRW-ETH",
+    "timeframe": "1d",
+    "as_of": "2026-12-06",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": 30.313364544835473,
+      "cagr": 0.615751479180384,
+      "bh_return": 14.698776297016769,
+      "n_trades": 564,
+      "win_rate": 100.0,
+      "profit_factor": "inf",
+      "mdd": 73.25565275861968,
+      "bh_mdd": 95.5905695611578,
+      "sharpe": 1.4049151382650797,
+      "exposure": 78.47328244274809,
+      "max_consec_loss": 0,
+      "avg_trade_return": 0.013984999999999905,
+      "max_deal_dd": 0.9036915059701934
+    },
+    "oos": {
+      "total_return": 11.476218809461527,
+      "cagr": 2.52607687645054,
+      "bh_return": -0.6352130627992696,
+      "n_trades": 503,
+      "win_rate": 100.0,
+      "profit_factor": "inf",
+      "mdd": 23.910118694116132,
+      "bh_mdd": 72.52697841726618,
+      "sharpe": 7.463714674502554,
+      "exposure": 31.19015047879617,
+      "max_consec_loss": 0,
+      "avg_trade_return": 0.013984999999999905,
+      "fee_drag": 3.0160415731949506,
+      "max_deal_dd": 0.3185727468654246
+    },
+    "suspicious": true,
+    "robustness": {
+      "grid": [
+        {
+          "params": "so_step_pct=1.125",
+          "oos_pf": 8.750673992724103,
+          "oos_n_trades": 342
+        },
+        {
+          "params": "so_step_pct=1.5",
+          "oos_pf": "inf",
+          "oos_n_trades": 503
+        },
+        {
+          "params": "so_step_pct=1.875",
+          "oos_pf": 7.730773661991328,
+          "oos_n_trades": 323
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "ko"
+  },
+  "best_pf": {
+    "strategy_id": "dca_bot_sl",
+    "strategy_name": "DCA bot with stop-loss (3Commas-style)",
+    "type": "lotsim",
+    "params": "sostep2.5-sl15",
+    "asset": "KRW-ETH",
+    "timeframe": "1d",
+    "as_of": "2026-12-06",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": 101.39579465226166,
+      "cagr": 0.9057169075105247,
+      "bh_return": 14.698776297016769,
+      "n_trades": 1984,
+      "win_rate": 98.94153225806451,
+      "profit_factor": 8.665989551272883,
+      "mdd": 58.84806090071606,
+      "bh_mdd": 95.5905695611578,
+      "sharpe": 3.0642862477687567,
+      "exposure": 24.274809160305345,
+      "max_consec_loss": 2,
+      "avg_trade_return": 0.012240274697580546,
+      "max_deal_dd": 0.43582511078826947
+    },
+    "oos": {
+      "total_return": 3.1400590416881453,
+      "cagr": 1.0327372150614371,
+      "bh_return": -0.6352130627992696,
+      "n_trades": 504,
+      "win_rate": 99.60317460317461,
+      "profit_factor": 23.269705004971655,
+      "mdd": 12.450323691567966,
+      "bh_mdd": 72.52697841726618,
+      "sharpe": 7.607745015272601,
+      "exposure": 31.053351573187417,
+      "max_consec_loss": 1,
+      "avg_trade_return": 0.013330892857142757,
+      "fee_drag": 0.7432834329383589,
+      "max_deal_dd": 0.17960075027023684
+    },
+    "suspicious": true,
+    "robustness": {
+      "grid": [
+        {
+          "params": "so_step_pct=1.875",
+          "oos_pf": 24.104076897580207,
+          "oos_n_trades": 522
+        },
+        {
+          "params": "so_step_pct=2.5",
+          "oos_pf": 23.269705004971655,
+          "oos_n_trades": 504
+        },
+        {
+          "params": "so_step_pct=3.125",
+          "oos_pf": 20.812943321179823,
+          "oos_n_trades": 451
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "ko"
+  },
+  "worst_pf": {
+    "strategy_id": "grid_bot",
+    "strategy_name": "Grid bot (Pionex-style spot grid)",
+    "type": "lotsim",
+    "params": "range20-grid20",
+    "asset": "KRW-BTC",
+    "timeframe": "1d",
+    "as_of": "2026-12-06",
+    "verdict": "DEAD",
+    "is": {
+      "total_return": -0.571769831373981,
+      "cagr": -0.11131766041778635,
+      "bh_return": 27.068372413023678,
+      "n_trades": 1202,
+      "win_rate": 79.45091514143094,
+      "profit_factor": 0.5581734958930428,
+      "mdd": 64.35693327873928,
+      "bh_mdd": 86.81314677160763,
+      "sharpe": -0.750749649210619,
+      "exposure": 47.2741136103698,
+      "max_consec_loss": 10,
+      "avg_trade_return": -0.013264246550871635,
+      "max_deal_dd": null
+    },
+    "oos": {
+      "total_return": -0.22308328192054372,
+      "cagr": -0.11841900992789911,
+      "bh_return": -0.5390498186259671,
+      "n_trades": 162,
+      "win_rate": 70.98765432098766,
+      "profit_factor": 0.33093867872572225,
+      "mdd": 27.14904723149042,
+      "bh_mdd": 66.65543140592436,
+      "sharpe": -1.4273303564518207,
+      "exposure": 40.355677154582764,
+      "max_consec_loss": 10,
+      "avg_trade_return": -0.02974619756722379,
+      "fee_drag": 0.01262463391422386,
+      "max_deal_dd": null
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "range_pct=15.0",
+          "oos_pf": 0.3553235831151188,
+          "oos_n_trades": 281
+        },
+        {
+          "params": "range_pct=20.0",
+          "oos_pf": 0.33093867872572225,
+          "oos_n_trades": 162
+        },
+        {
+          "params": "range_pct=25.0",
+          "oos_pf": 0.37135463092631654,
+          "oos_n_trades": 123
+        }
+      ],
+      "share_pf_ge_1": 0.0,
+      "n_pass": 0,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "ko"
+  },
+  "n_rows": 140,
+  "title": "2026-12-07 \uc8fc\uac04 \uc694\uc57d: \uc0dd\uc874 4 / \uc57d\ud654 23 / \uc0ac\ub9dd 43 \u2014 \uc774\ubc88 \uc8fc \ubcc0\uacbd \uc0ac\ud56d",
+  "markdown": "# 2026-12-07 \uc8fc\uac04 \uc694\uc57d: \uc0dd\uc874 4 / \uc57d\ud654 23 / \uc0ac\ub9dd 43 \u2014 \uc774\ubc88 \uc8fc \ubcc0\uacbd \uc0ac\ud56d\n\n- \uc774\ubc88 \uc2e4\ud589\uc740 \uc804\ub7b5\u00b7\uc790\uc0b0\u00b7\uc2dc\uac04\ub300 \uc870\ud569 140\uac74\uc744 \ub2e4\ub918\uc2b5\ub2c8\ub2e4: \uc0dd\uc874 4\uac74, \uc57d\ud654 23\uac74, \uc0ac\ub9dd 43\uac74, \ud45c\ubcf8 \ubd80\uc871 18\uac74\uc785\ub2c8\ub2e4.\n- 2026-11-30 \uc2e4\ud589 \uc774\ud6c4 \ud310\uc815\uc774 13\uac74 \ubc14\ub00c\uc5c8\uc2b5\ub2c8\ub2e4.\n- \uac70\ub798\uac00 30\ud68c \uc774\uc0c1\uc778 \uc870\ud569\uc758 \ud45c\ubcf8\uc678 \uc21c\uc190\uc775\ube44 \uc911, \uac00\uc7a5 \ub192\uc740 \uac12\uc740 23.27(\uc190\uc808 \ud3ec\ud568 \ubd84\ud560\ub9e4\uc218 \ubd07 (DCA bot with stop-loss)(sostep2.5-sl15) KRW-ETH (\uc774\ub354\ub9ac\uc6c0) \uc77c\ubd09 (1d)), \uac00\uc7a5 \ub0ae\uc740 \uac12\uc740 0.33(\uadf8\ub9ac\ub4dc \ubd07, \ud30c\uc774\uc624\ub125\uc2a4 \ubc29\uc2dd (Grid bot, Pionex-style spot grid)(range20-grid20) KRW-BTC (\ube44\ud2b8\ucf54\uc778) \uc77c\ubd09 (1d))\uc774\uc5c8\uc2b5\ub2c8\ub2e4.\n\n## \ud310\uc815 \ubcc0\uacbd\n- \uc774\ub3d9\ud3c9\uade0\uc120 \uc704\uc5d0\uc11c\ub9cc \ubcf4\uc720 (Price above SMA)(n200) KRW-BTC 4h: ALIVE -> FADING\n- \uc774\ub3d9\ud3c9\uade0\uc120 \uc704\uc5d0\uc11c\ub9cc \ubcf4\uc720 (Price above SMA)(n50) KRW-ETH 4h: FADING -> DEAD\n- \ubcfc\ub9b0\uc800\ubc34\ub4dc \ub3cc\ud30c (Bollinger breakout)(20-2) KRW-ETH 4h: FADING -> DEAD\n- \ubd84\ud560\ub9e4\uc218 \ubd07, 3\ucee4\ub9e8\uc2a4 \ubc29\uc2dd (DCA bot, 3Commas-style safety orders)(sostep1.5) KRW-BTC 4h: ALIVE -> FADING\n- \ubd84\ud560\ub9e4\uc218 \ubd07, 3\ucee4\ub9e8\uc2a4 \ubc29\uc2dd (DCA bot, 3Commas-style safety orders)(sostep1.5) KRW-ETH 4h: FADING -> DEAD\n- 3\ubd09 \uc5f0\uc18d \ud558\ub77d \ub4a4 \ub9e4\uc218 (Buy the dip, 3 down closes)(fixed) KRW-ETH 1d: ALIVE -> FADING\n- \ub3c8\uce58\uc548 \ucc44\ub110 \ub3cc\ud30c, \ud130\ud2c0 \ubc29\uc2dd (Donchian/Turtle breakout)(20-10) KRW-BTC 4h: FADING -> DEAD\n- \ub3c8\uce58\uc548 \ucc44\ub110 \ub3cc\ud30c, \ud130\ud2c0 \ubc29\uc2dd (Donchian/Turtle breakout)(20-10) KRW-ETH 1d: FADING -> DEAD\n- \ub3c8\uce58\uc548 \ucc44\ub110 \ub3cc\ud30c, \ud130\ud2c0 \ubc29\uc2dd (Donchian/Turtle breakout)(20-10) KRW-ETH 4h: ALIVE -> FADING\n- \uc9c0\uc218\uc774\ub3d9\ud3c9\uade0 9/21 \uad50\ucc28 (EMA 9/21 crossover)(9-21) KRW-BTC 4h: FADING -> DEAD\n- \ub2e8\uc21c\uc774\ub3d9\ud3c9\uade0 \uad50\ucc28 (SMA crossover)(10-50) KRW-ETH 4h: FADING -> DEAD\n- \ub2e8\uc21c\uc774\ub3d9\ud3c9\uade0 \uad50\ucc28 (SMA crossover)(20-100) KRW-ETH 4h: FADING -> DEAD\n- \uc288\ud37c\ud2b8\ub80c\ub4dc (Supertrend)(10-3) KRW-BTC 4h: FADING -> DEAD\n\n\ubcf8 \uc694\uc57d\uc740 \uc774\ubbf8 \uacf5\uac1c\ub41c \uc218\uce58\ub97c \ub2e4\uc2dc \uc815\ub9ac\ud55c \uac83\uc774\uba70 \ud22c\uc790 \uc790\ubb38\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
+  "html_body": "<ul><li>\uc774\ubc88 \uc2e4\ud589\uc740 \uc804\ub7b5\u00b7\uc790\uc0b0\u00b7\uc2dc\uac04\ub300 \uc870\ud569 140\uac74\uc744 \ub2e4\ub918\uc2b5\ub2c8\ub2e4: \uc0dd\uc874 4\uac74, \uc57d\ud654 23\uac74, \uc0ac\ub9dd 43\uac74, \ud45c\ubcf8 \ubd80\uc871 18\uac74\uc785\ub2c8\ub2e4.</li><li>2026-11-30 \uc2e4\ud589 \uc774\ud6c4 \ud310\uc815\uc774 13\uac74 \ubc14\ub00c\uc5c8\uc2b5\ub2c8\ub2e4.</li><li>\uac70\ub798\uac00 30\ud68c \uc774\uc0c1\uc778 \uc870\ud569\uc758 \ud45c\ubcf8\uc678 \uc21c\uc190\uc775\ube44 \uc911, \uac00\uc7a5 \ub192\uc740 \uac12\uc740 23.27(\uc190\uc808 \ud3ec\ud568 \ubd84\ud560\ub9e4\uc218 \ubd07 (DCA bot with stop-loss)(sostep2.5-sl15) KRW-ETH (\uc774\ub354\ub9ac\uc6c0) \uc77c\ubd09 (1d)), \uac00\uc7a5 \ub0ae\uc740 \uac12\uc740 0.33(\uadf8\ub9ac\ub4dc \ubd07, \ud30c\uc774\uc624\ub125\uc2a4 \ubc29\uc2dd (Grid bot, Pionex-style spot grid)(range20-grid20) KRW-BTC (\ube44\ud2b8\ucf54\uc778) \uc77c\ubd09 (1d))\uc774\uc5c8\uc2b5\ub2c8\ub2e4.</li></ul><h2>\ud310\uc815 \ubcc0\uacbd</h2><ul><li>\uc774\ub3d9\ud3c9\uade0\uc120 \uc704\uc5d0\uc11c\ub9cc \ubcf4\uc720 (Price above SMA)(n200) KRW-BTC 4h: ALIVE &rarr; FADING</li><li>\uc774\ub3d9\ud3c9\uade0\uc120 \uc704\uc5d0\uc11c\ub9cc \ubcf4\uc720 (Price above SMA)(n50) KRW-ETH 4h: FADING &rarr; DEAD</li><li>\ubcfc\ub9b0\uc800\ubc34\ub4dc \ub3cc\ud30c (Bollinger breakout)(20-2) KRW-ETH 4h: FADING &rarr; DEAD</li><li>\ubd84\ud560\ub9e4\uc218 \ubd07, 3\ucee4\ub9e8\uc2a4 \ubc29\uc2dd (DCA bot, 3Commas-style safety orders)(sostep1.5) KRW-BTC 4h: ALIVE &rarr; FADING</li><li>\ubd84\ud560\ub9e4\uc218 \ubd07, 3\ucee4\ub9e8\uc2a4 \ubc29\uc2dd (DCA bot, 3Commas-style safety orders)(sostep1.5) KRW-ETH 4h: FADING &rarr; DEAD</li><li>3\ubd09 \uc5f0\uc18d \ud558\ub77d \ub4a4 \ub9e4\uc218 (Buy the dip, 3 down closes)(fixed) KRW-ETH 1d: ALIVE &rarr; FADING</li><li>\ub3c8\uce58\uc548 \ucc44\ub110 \ub3cc\ud30c, \ud130\ud2c0 \ubc29\uc2dd (Donchian/Turtle breakout)(20-10) KRW-BTC 4h: FADING &rarr; DEAD</li><li>\ub3c8\uce58\uc548 \ucc44\ub110 \ub3cc\ud30c, \ud130\ud2c0 \ubc29\uc2dd (Donchian/Turtle breakout)(20-10) KRW-ETH 1d: FADING &rarr; DEAD</li><li>\ub3c8\uce58\uc548 \ucc44\ub110 \ub3cc\ud30c, \ud130\ud2c0 \ubc29\uc2dd (Donchian/Turtle breakout)(20-10) KRW-ETH 4h: ALIVE &rarr; FADING</li><li>\uc9c0\uc218\uc774\ub3d9\ud3c9\uade0 9/21 \uad50\ucc28 (EMA 9/21 crossover)(9-21) KRW-BTC 4h: FADING &rarr; DEAD</li><li>\ub2e8\uc21c\uc774\ub3d9\ud3c9\uade0 \uad50\ucc28 (SMA crossover)(10-50) KRW-ETH 4h: FADING &rarr; DEAD</li><li>\ub2e8\uc21c\uc774\ub3d9\ud3c9\uade0 \uad50\ucc28 (SMA crossover)(20-100) KRW-ETH 4h: FADING &rarr; DEAD</li><li>\uc288\ud37c\ud2b8\ub80c\ub4dc (Supertrend)(10-3) KRW-BTC 4h: FADING &rarr; DEAD</li></ul>"
+}

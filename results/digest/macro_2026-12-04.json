@@ -1,0 +1,288 @@
+{
+  "edition": "macro",
+  "as_of": "2026-12-04",
+  "tally": {
+    "ALIVE": 8,
+    "FADING": 30,
+    "DEAD": 14,
+    "TOO FEW TRADES": 58
+  },
+  "first_week": false,
+  "prev_as_of": "2026-11-27",
+  "flips": [
+    {
+      "strategy_id": "above_sma",
+      "strategy_name": "Price above SMA",
+      "params": "n200",
+      "asset": "USDJPY",
+      "timeframe": "1d",
+      "from": "DEAD",
+      "to": "TOO FEW TRADES"
+    },
+    {
+      "strategy_id": "ema200_macd",
+      "strategy_name": "EMA200 trend + MACD cross",
+      "params": "ema200-macd12.26.9",
+      "asset": "USO",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "ema_cross",
+      "strategy_name": "EMA crossover",
+      "params": "12-26",
+      "asset": "USDJPY",
+      "timeframe": "1d",
+      "from": "DEAD",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "params": "range10-grid20",
+      "asset": "EURUSD",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "params": "range10-grid20",
+      "asset": "USDJPY",
+      "timeframe": "1d",
+      "from": "ALIVE",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "macd",
+      "strategy_name": "MACD signal cross",
+      "params": "12-26-9",
+      "asset": "USO",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "vol_breakout",
+      "strategy_name": "Larry Williams volatility breakout",
+      "params": "k0.7",
+      "asset": "EURUSD",
+      "timeframe": "1d",
+      "from": "DEAD",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "vol_breakout_trend",
+      "strategy_name": "Volatility breakout + trend filter",
+      "params": "k0.5-sma20",
+      "asset": "USO",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "DEAD"
+    }
+  ],
+  "biggest_fee_drag": {
+    "strategy_id": "vol_breakout",
+    "strategy_name": "Larry Williams volatility breakout",
+    "type": "onebar",
+    "params": "k0.5",
+    "asset": "SLV",
+    "timeframe": "1d",
+    "as_of": "2026-12-04",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": 1.7048212247237213,
+      "cagr": 0.0571600649578301,
+      "bh_return": 1.1751839271849596,
+      "n_trades": 1832,
+      "win_rate": 49.12663755458515,
+      "profit_factor": 1.118608159893275,
+      "mdd": 57.554065425959,
+      "bh_mdd": 76.2801514255676,
+      "sharpe": 0.39515332697127753,
+      "exposure": 66.65927732210153,
+      "max_consec_loss": 13,
+      "avg_trade_return": 0.0007029680535135281
+    },
+    "oos": {
+      "total_return": 0.391187212604853,
+      "cagr": 0.18026197959422596,
+      "bh_return": 0.47049773129855343,
+      "n_trades": 201,
+      "win_rate": 53.233830845771145,
+      "profit_factor": 1.236761529750459,
+      "mdd": 43.93734866075207,
+      "bh_mdd": 65.11363571504587,
+      "sharpe": 0.7995172811273422,
+      "exposure": 66.13545816733067,
+      "max_consec_loss": 8,
+      "avg_trade_return": 0.0019485173633919369,
+      "fee_drag": 0.11647084776789018
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "k=0.4",
+          "oos_pf": 1.12250960825695,
+          "oos_n_trades": 251
+        },
+        {
+          "params": "k=0.5",
+          "oos_pf": 1.236761529750459,
+          "oos_n_trades": 201
+        },
+        {
+          "params": "k=0.6",
+          "oos_pf": 1.2632896155101618,
+          "oos_n_trades": 161
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "edition": "macro"
+  },
+  "best_pf": {
+    "strategy_id": "dca_bot",
+    "strategy_name": "DCA bot (3Commas-style safety orders)",
+    "type": "lotsim",
+    "params": "sostep2.5",
+    "asset": "USO",
+    "timeframe": "1d",
+    "as_of": "2026-12-04",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": 0.228712210439735,
+      "cagr": 0.011572454604040994,
+      "bh_return": -0.822513629528659,
+      "n_trades": 377,
+      "win_rate": 99.73474801061008,
+      "profit_factor": 7.082757222306073,
+      "mdd": 77.1837051697567,
+      "bh_mdd": 98.18692538851106,
+      "sharpe": 0.1539377284171098,
+      "exposure": 91.64265129682997,
+      "max_consec_loss": 1,
+      "avg_trade_return": 0.012674134043227616,
+      "max_deal_dd": 0.9504232216438506
+    },
+    "oos": {
+      "total_return": 0.40616495605318503,
+      "cagr": 0.18662372753241274,
+      "bh_return": 0.8869986923322433,
+      "n_trades": 154,
+      "win_rate": 99.35064935064936,
+      "profit_factor": 15.98831352066472,
+      "mdd": 17.416216573673417,
+      "bh_mdd": 32.485622312865615,
+      "sharpe": 1.0888269219649085,
+      "exposure": 69.32270916334662,
+      "max_consec_loss": 1,
+      "avg_trade_return": 0.013781436768503207,
+      "fee_drag": 0.013631586650793004,
+      "max_deal_dd": 0.23576757269091217
+    },
+    "suspicious": true,
+    "robustness": {
+      "grid": [
+        {
+          "params": "so_step_pct=1.875",
+          "oos_pf": 10.572991227650872,
+          "oos_n_trades": 110
+        },
+        {
+          "params": "so_step_pct=2.5",
+          "oos_pf": 15.98831352066472,
+          "oos_n_trades": 154
+        },
+        {
+          "params": "so_step_pct=3.125",
+          "oos_pf": 15.432301536778484,
+          "oos_n_trades": 137
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "macro"
+  },
+  "worst_pf": {
+    "strategy_id": "grid_bot",
+    "strategy_name": "Grid bot (Pionex-style spot grid)",
+    "type": "lotsim",
+    "params": "range10-grid20",
+    "asset": "SLV",
+    "timeframe": "1d",
+    "as_of": "2026-12-04",
+    "verdict": "DEAD",
+    "is": {
+      "total_return": -0.6517000999570539,
+      "cagr": -0.05721658028033283,
+      "bh_return": 1.1751839271849596,
+      "n_trades": 2115,
+      "win_rate": 75.0354609929078,
+      "profit_factor": 0.44897665830234074,
+      "mdd": 65.47092285006022,
+      "bh_mdd": 76.2801514255676,
+      "sharpe": -0.9798177268556817,
+      "exposure": 49.03569053424961,
+      "max_consec_loss": 30,
+      "avg_trade_return": -0.009688961267662218,
+      "max_deal_dd": null
+    },
+    "oos": {
+      "total_return": -0.3354020865429804,
+      "cagr": -0.18543448788778338,
+      "bh_return": 0.47049773129855343,
+      "n_trades": 330,
+      "win_rate": 63.93939393939394,
+      "profit_factor": 0.21857450797775058,
+      "mdd": 35.65247388027044,
+      "bh_mdd": 65.11363571504587,
+      "sharpe": -1.81325529758478,
+      "exposure": 38.047808764940235,
+      "max_consec_loss": 10,
+      "avg_trade_return": -0.024028896535677573,
+      "fee_drag": 0.004374843742456558,
+      "max_deal_dd": null
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "range_pct=7.5",
+          "oos_pf": 0.17641265875030587,
+          "oos_n_trades": 523
+        },
+        {
+          "params": "range_pct=10.0",
+          "oos_pf": 0.21857450797775058,
+          "oos_n_trades": 330
+        },
+        {
+          "params": "range_pct=12.5",
+          "oos_pf": 0.33045882109201496,
+          "oos_n_trades": 275
+        }
+      ],
+      "share_pf_ge_1": 0.0,
+      "n_pass": 0,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "macro"
+  },
+  "n_rows": 175,
+  "title": "Week of 2026-12-04: 8 alive / 30 fading / 14 dead \u2014 what changed",
+  "markdown": "# Week of 2026-12-04: 8 alive / 30 fading / 14 dead \u2014 what changed\n\n- This run covers 175 strategy/asset/timeframe rows: 8 ALIVE, 30 FADING, 14 DEAD, 58 with too few trades.\n- 8 verdict(s) changed since the 2026-11-27 run.\n- Among rows with at least 30 out-of-sample trades, the highest was 15.99 (DCA bot (3Commas-style safety orders) (sostep2.5) on USO 1d); the lowest was 0.22 (Grid bot (Pionex-style spot grid) (range10-grid20) on SLV 1d).\n\n## Verdict changes\n- Price above SMA (n200) on USDJPY 1d: DEAD -> TOO FEW TRADES\n- EMA200 trend + MACD cross (ema200-macd12.26.9) on USO 1d: FADING -> DEAD\n- EMA crossover (12-26) on USDJPY 1d: DEAD -> FADING\n- Grid bot (Pionex-style spot grid) (range10-grid20) on EURUSD 1d: FADING -> DEAD\n- Grid bot (Pionex-style spot grid) (range10-grid20) on USDJPY 1d: ALIVE -> FADING\n- MACD signal cross (12-26-9) on USO 1d: FADING -> DEAD\n- Larry Williams volatility breakout (k0.7) on EURUSD 1d: DEAD -> FADING\n- Volatility breakout + trend filter (k0.5-sma20) on USO 1d: FADING -> DEAD\n\nBiggest fee drag: 11.6% on Larry Williams volatility breakout (k0.5) on SLV 1d.\n\nThis digest restates numbers already published on the site; it is not investment advice.",
+  "html_body": "<ul><li>This run covers 175 strategy/asset/timeframe rows: 8 ALIVE, 30 FADING, 14 DEAD, 58 with too few trades.</li><li>8 verdict(s) changed since the 2026-11-27 run.</li><li>Among rows with at least 30 out-of-sample trades, the highest was 15.99 (DCA bot (3Commas-style safety orders) (sostep2.5) on USO 1d); the lowest was 0.22 (Grid bot (Pionex-style spot grid) (range10-grid20) on SLV 1d).</li></ul><h2>Verdict changes</h2><ul><li>Price above SMA (n200) on USDJPY 1d: DEAD &rarr; TOO FEW TRADES</li><li>EMA200 trend + MACD cross (ema200-macd12.26.9) on USO 1d: FADING &rarr; DEAD</li><li>EMA crossover (12-26) on USDJPY 1d: DEAD &rarr; FADING</li><li>Grid bot (Pionex-style spot grid) (range10-grid20) on EURUSD 1d: FADING &rarr; DEAD</li><li>Grid bot (Pionex-style spot grid) (range10-grid20) on USDJPY 1d: ALIVE &rarr; FADING</li><li>MACD signal cross (12-26-9) on USO 1d: FADING &rarr; DEAD</li><li>Larry Williams volatility breakout (k0.7) on EURUSD 1d: DEAD &rarr; FADING</li><li>Volatility breakout + trend filter (k0.5-sma20) on USO 1d: FADING &rarr; DEAD</li></ul><p><strong>Biggest fee drag:</strong> 11.6% on Larry Williams volatility breakout (k0.5) on SLV 1d.</p>"
+}

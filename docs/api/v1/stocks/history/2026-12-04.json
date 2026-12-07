@@ -1,0 +1,5058 @@
+{
+  "project_name": "Dead or Alive",
+  "edition": "stocks",
+  "lang": "en",
+  "tagline": "Popular trading strategies, re-tested every week \u2014 after fees, out-of-sample.",
+  "generated_at": "2026-12-07T08:48:55.745135+00:00",
+  "as_of": "2026-12-04",
+  "oos_days": 730,
+  "tally": {
+    "ALIVE": 4,
+    "FADING": 14,
+    "DEAD": 3,
+    "TOO FEW TRADES": 23
+  },
+  "rows": [
+    {
+      "strategy_id": "sma_cross",
+      "strategy_name": "SMA crossover",
+      "type": "state",
+      "params": "10-50",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 1.0804897411303913,
+        "cagr": 0.029882114654855574,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 82,
+        "win_rate": 41.46341463414634,
+        "profit_factor": 1.6740358741105918,
+        "mdd": 33.51428960880458,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.3191094957329238,
+        "exposure": 64.13078149920256,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.010549626540940531
+      },
+      "oos": {
+        "total_return": 0.1494132833878401,
+        "cagr": 0.07240437347755946,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 7,
+        "win_rate": 42.857142857142854,
+        "profit_factor": 2.918668722766645,
+        "mdd": 7.409718481787508,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.7425719379415715,
+        "exposure": 72.50996015936255,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.022416902703541384,
+        "fee_drag": 0.003222867144853314
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=8, n_slow=38",
+            "oos_pf": 2.5223846890019037,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_fast=8, n_slow=50",
+            "oos_pf": 3.0383683130291104,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_fast=8, n_slow=62",
+            "oos_pf": 2.861196943141628,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_fast=10, n_slow=38",
+            "oos_pf": 2.0502611258361743,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_fast=10, n_slow=50",
+            "oos_pf": 2.918668722766645,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_fast=10, n_slow=62",
+            "oos_pf": 2.1273722723629107,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_fast=12, n_slow=38",
+            "oos_pf": 1.78094248238224,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_fast=12, n_slow=50",
+            "oos_pf": 2.7332385514035678,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_fast=12, n_slow=62",
+            "oos_pf": 2.0008495315385804,
+            "oos_n_trades": 5
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "sma_cross",
+      "strategy_name": "SMA crossover",
+      "type": "state",
+      "params": "20-100",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 2.1413684727894093,
+        "cagr": 0.04708008022612775,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 35,
+        "win_rate": 48.57142857142857,
+        "profit_factor": 2.7331925482174984,
+        "mdd": 23.695333174816437,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.45946389671353055,
+        "exposure": 67.8468899521531,
+        "max_consec_loss": 5,
+        "avg_trade_return": 0.04047206732688144
+      },
+      "oos": {
+        "total_return": 0.11852880138464883,
+        "cagr": 0.057841236092639914,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 3,
+        "win_rate": 66.66666666666666,
+        "profit_factor": 2.7278769068553923,
+        "mdd": 9.301226966679232,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.5459771970215052,
+        "exposure": 80.47808764940238,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.04154463630081725,
+        "fee_drag": 0.0013430402425507193
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=15, n_slow=75",
+            "oos_pf": 3.2519903195549333,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=15, n_slow=100",
+            "oos_pf": 3.2042857065425427,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=15, n_slow=125",
+            "oos_pf": 2.783120933932817,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=20, n_slow=75",
+            "oos_pf": 3.2342021976229747,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=20, n_slow=100",
+            "oos_pf": 2.7278769068553923,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=20, n_slow=125",
+            "oos_pf": 1.7585527670481347,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=25, n_slow=75",
+            "oos_pf": 2.5121764691176183,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=25, n_slow=100",
+            "oos_pf": 2.1339362839013263,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=25, n_slow=125",
+            "oos_pf": 1.9120279446990793,
+            "oos_n_trades": 3
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "sma_cross",
+      "strategy_name": "SMA crossover",
+      "type": "state",
+      "params": "50-200",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 4.311044229569944,
+        "cagr": 0.06941430009205973,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 12,
+        "win_rate": 83.33333333333334,
+        "profit_factor": 15.627529639892009,
+        "mdd": 34.104746893243934,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.6071666914432966,
+        "exposure": 67.78309409888357,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.16329651576635665
+      },
+      "oos": {
+        "total_return": 0.05026404892084946,
+        "cagr": 0.02492403362212392,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 2,
+        "win_rate": 50.0,
+        "profit_factor": 1.6391098554515324,
+        "mdd": 18.9989041295049,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.23024857079958957,
+        "exposure": 89.2430278884462,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.0349170578920216,
+        "fee_drag": 0.0008405474244848055
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=38, n_slow=150",
+            "oos_pf": 1.3186227526313365,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=38, n_slow=200",
+            "oos_pf": 1.5328987359314163,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=38, n_slow=250",
+            "oos_pf": 1.948984116130988,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=50, n_slow=150",
+            "oos_pf": 0.5444834318861523,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=50, n_slow=200",
+            "oos_pf": 1.6391098554515324,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=50, n_slow=250",
+            "oos_pf": 1.7277369733846804,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=62, n_slow=150",
+            "oos_pf": 0.8610499183431662,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=62, n_slow=200",
+            "oos_pf": 1.479315465571811,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=62, n_slow=250",
+            "oos_pf": 2.1648413846659396,
+            "oos_n_trades": 2
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "ema_cross",
+      "strategy_name": "EMA crossover",
+      "type": "state",
+      "params": "12-26",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 1.0627298725653471,
+        "cagr": 0.029527317485304128,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 97,
+        "win_rate": 43.29896907216495,
+        "profit_factor": 1.6173323392711054,
+        "mdd": 29.85128967395253,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.3208550066466486,
+        "exposure": 64.80063795853269,
+        "max_consec_loss": 8,
+        "avg_trade_return": 0.00870809946023461
+      },
+      "oos": {
+        "total_return": 0.18338768015000473,
+        "cagr": 0.08820118184503034,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 9,
+        "win_rate": 44.44444444444444,
+        "profit_factor": 3.3046322432841673,
+        "mdd": 6.890838194670934,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.9021848476916342,
+        "exposure": 71.91235059760956,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.02097760353939224,
+        "fee_drag": 0.004267873268025912
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=9, n_slow=20",
+            "oos_pf": 2.6820146172897963,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_fast=9, n_slow=26",
+            "oos_pf": 2.676899018959538,
+            "oos_n_trades": 11
+          },
+          {
+            "params": "n_fast=9, n_slow=32",
+            "oos_pf": 3.0079157130065077,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_fast=12, n_slow=20",
+            "oos_pf": 3.1372534922771207,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_fast=12, n_slow=26",
+            "oos_pf": 3.3046322432841673,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_fast=12, n_slow=32",
+            "oos_pf": 2.4861650135877875,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_fast=15, n_slow=20",
+            "oos_pf": 2.868890729196912,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_fast=15, n_slow=26",
+            "oos_pf": 2.861526694436796,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_fast=15, n_slow=32",
+            "oos_pf": 2.574312236838284,
+            "oos_n_trades": 7
+          }
+        ],
+        "share_pf_ge_1": 0.3333333333333333,
+        "n_pass": 3,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "above_sma",
+      "strategy_name": "Price above SMA",
+      "type": "state",
+      "params": "n200",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 3.088964212207687,
+        "cagr": 0.05823369953706958,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 79,
+        "win_rate": 35.44303797468354,
+        "profit_factor": 2.985711490791827,
+        "mdd": 22.302282243573636,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.5842691590385458,
+        "exposure": 68.18181818181817,
+        "max_consec_loss": 10,
+        "avg_trade_return": 0.02150866256255156
+      },
+      "oos": {
+        "total_return": 0.1026314230430081,
+        "cagr": 0.05026696420177079,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 5,
+        "win_rate": 40.0,
+        "profit_factor": 2.0689723522491086,
+        "mdd": 10.756228748140472,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.46643280447983126,
+        "exposure": 87.25099601593625,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.022444398223750016,
+        "fee_drag": 0.0022074696093048463
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n=150",
+            "oos_pf": 3.207537050453329,
+            "oos_n_trades": 6
+          },
+          {
+            "params": "n=200",
+            "oos_pf": 2.0689723522491086,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n=250",
+            "oos_pf": 1.2445429818569906,
+            "oos_n_trades": 8
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "above_sma",
+      "strategy_name": "Price above SMA",
+      "type": "state",
+      "params": "n50",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 0.8601006000582729,
+        "cagr": 0.02525770844631592,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 222,
+        "win_rate": 31.53153153153153,
+        "profit_factor": 1.3801011899345863,
+        "mdd": 33.68203199956126,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.2873542005624392,
+        "exposure": 64.54545454545455,
+        "max_consec_loss": 10,
+        "avg_trade_return": 0.0034176262713924285
+      },
+      "oos": {
+        "total_return": 0.12945024118947202,
+        "cagr": 0.06301370612847035,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 20,
+        "win_rate": 35.0,
+        "profit_factor": 1.8890255155077682,
+        "mdd": 8.51935615132251,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.6633364589536583,
+        "exposure": 70.91633466135458,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.007018758970220473,
+        "fee_drag": 0.009071841031495165
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n=38",
+            "oos_pf": 1.7500725719667405,
+            "oos_n_trades": 21
+          },
+          {
+            "params": "n=50",
+            "oos_pf": 1.8890255155077682,
+            "oos_n_trades": 20
+          },
+          {
+            "params": "n=62",
+            "oos_pf": 2.2621016012276343,
+            "oos_n_trades": 19
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "donchian",
+      "strategy_name": "Donchian/Turtle breakout",
+      "type": "state",
+      "params": "20-10",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 1.061523235603273,
+        "cagr": 0.029503105684615116,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 108,
+        "win_rate": 47.22222222222222,
+        "profit_factor": 1.701914399397854,
+        "mdd": 36.30713177226177,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.35969544134212034,
+        "exposure": 48.771929824561404,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.0075601286598208205
+      },
+      "oos": {
+        "total_return": 0.10185713099614224,
+        "cagr": 0.049896669991870146,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 10,
+        "win_rate": 40.0,
+        "profit_factor": 1.9803141710255951,
+        "mdd": 7.8230725015532965,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.6011747813625163,
+        "exposure": 53.38645418326693,
+        "max_consec_loss": 3,
+        "avg_trade_return": 0.010688129945746739,
+        "fee_drag": 0.004416255204940045
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_high=15, n_low=8",
+            "oos_pf": 1.8851655633416584,
+            "oos_n_trades": 13
+          },
+          {
+            "params": "n_high=15, n_low=10",
+            "oos_pf": 2.3702998895904166,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_high=15, n_low=12",
+            "oos_pf": 2.467581608046438,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_high=20, n_low=8",
+            "oos_pf": 1.8302989357666413,
+            "oos_n_trades": 12
+          },
+          {
+            "params": "n_high=20, n_low=10",
+            "oos_pf": 1.9803141710255951,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_high=20, n_low=12",
+            "oos_pf": 2.099160818517756,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_high=25, n_low=8",
+            "oos_pf": 1.3506750904060567,
+            "oos_n_trades": 12
+          },
+          {
+            "params": "n_high=25, n_low=10",
+            "oos_pf": 1.495992117105669,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_high=25, n_low=12",
+            "oos_pf": 1.626402089903236,
+            "oos_n_trades": 9
+          }
+        ],
+        "share_pf_ge_1": 0.6666666666666666,
+        "n_pass": 6,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "donchian",
+      "strategy_name": "Donchian/Turtle breakout",
+      "type": "state",
+      "params": "55-20",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.20390559709404354,
+        "cagr": 0.007486236206578845,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 61,
+        "win_rate": 45.90163934426229,
+        "profit_factor": 1.2446975486432892,
+        "mdd": 29.37894957129433,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.1317623344471828,
+        "exposure": 43.23763955342903,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.004201684046743952
+      },
+      "oos": {
+        "total_return": -0.02347097131209397,
+        "cagr": -0.011851919353709883,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 0.9175655501730691,
+        "mdd": 9.706458722868616,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": -0.08320345597268904,
+        "exposure": 61.15537848605578,
+        "max_consec_loss": 2,
+        "avg_trade_return": -0.001998797563496809,
+        "fee_drag": 0.002738112885972366
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_high=41, n_low=15",
+            "oos_pf": 1.4159505865260593,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_high=41, n_low=20",
+            "oos_pf": 1.0689430728227993,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_high=41, n_low=25",
+            "oos_pf": 1.7371223617731137,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_high=55, n_low=15",
+            "oos_pf": 1.2192349579616721,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_high=55, n_low=20",
+            "oos_pf": 0.9175655501730691,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_high=55, n_low=25",
+            "oos_pf": 1.5290789220560745,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_high=69, n_low=15",
+            "oos_pf": 1.1802565266367506,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_high=69, n_low=20",
+            "oos_pf": 0.8875706869596057,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_high=69, n_low=25",
+            "oos_pf": 1.487855929318834,
+            "oos_n_trades": 5
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "vol_breakout",
+      "strategy_name": "Larry Williams volatility breakout",
+      "type": "onebar",
+      "params": "k0.5",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": -0.6634637614320036,
+        "cagr": -0.04282630855839209,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 2647,
+        "win_rate": 50.85001888930864,
+        "profit_factor": 0.8993151567049508,
+        "mdd": 77.48485978471513,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": -0.3251208993314629,
+        "exposure": 69.40988835725678,
+        "max_consec_loss": 9,
+        "avg_trade_return": -0.0003569541909668937
+      },
+      "oos": {
+        "total_return": 0.21139182861658257,
+        "cagr": 0.10105300255775629,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 215,
+        "win_rate": 57.674418604651166,
+        "profit_factor": 1.4140118134595128,
+        "mdd": 6.132974595294726,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.9932428965173699,
+        "exposure": 71.51394422310757,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.000925091218932921,
+        "fee_drag": 0.10879065378068509
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "k=0.4",
+            "oos_pf": 1.2621092327951644,
+            "oos_n_trades": 257
+          },
+          {
+            "params": "k=0.5",
+            "oos_pf": 1.4140118134595128,
+            "oos_n_trades": 215
+          },
+          {
+            "params": "k=0.6",
+            "oos_pf": 1.363134991943253,
+            "oos_n_trades": 171
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "vol_breakout",
+      "strategy_name": "Larry Williams volatility breakout",
+      "type": "onebar",
+      "params": "k0.7",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": -0.31534187793976676,
+        "cagr": -0.015110602305886567,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 1698,
+        "win_rate": 53.35689045936396,
+        "profit_factor": 0.9451671472704452,
+        "mdd": 55.9673618714269,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": -0.14372393499456512,
+        "exposure": 49.633173843700156,
+        "max_consec_loss": 8,
+        "avg_trade_return": -0.00017684718539101585
+      },
+      "oos": {
+        "total_return": 0.119021619430566,
+        "cagr": 0.0580751785828697,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 134,
+        "win_rate": 60.447761194029844,
+        "profit_factor": 1.4143373156532364,
+        "mdd": 5.904698577318901,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.720208281411897,
+        "exposure": 48.40637450199203,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.0008703321377126847,
+        "fee_drag": 0.06161612064149158
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "k=0.6",
+            "oos_pf": 1.363134991943253,
+            "oos_n_trades": 171
+          },
+          {
+            "params": "k=0.7",
+            "oos_pf": 1.4143373156532364,
+            "oos_n_trades": 134
+          },
+          {
+            "params": "k=0.8",
+            "oos_pf": 1.2235855015351258,
+            "oos_n_trades": 98
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "vol_breakout_trend",
+      "strategy_name": "Volatility breakout + trend filter",
+      "type": "onebar",
+      "params": "k0.5-sma20",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "DEAD",
+      "is": {
+        "total_return": -0.49080638720278225,
+        "cagr": -0.026761638414807498,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 1624,
+        "win_rate": 48.95320197044335,
+        "profit_factor": 0.8617839052204127,
+        "mdd": 60.57698424086249,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": -0.405152011373696,
+        "exposure": 43.0622009569378,
+        "max_consec_loss": 9,
+        "avg_trade_return": -0.00038569365409957745
+      },
+      "oos": {
+        "total_return": -0.017193764743911766,
+        "cagr": -0.008668406209428547,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 132,
+        "win_rate": 55.3030303030303,
+        "profit_factor": 0.9499631576708882,
+        "mdd": 6.891668046360177,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": -0.14308816862625792,
+        "exposure": 44.02390438247012,
+        "max_consec_loss": 7,
+        "avg_trade_return": -0.00011313644987936294,
+        "fee_drag": 0.053286556054130685
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "k=0.4, sma_n=15",
+            "oos_pf": 1.0393767810388324,
+            "oos_n_trades": 158
+          },
+          {
+            "params": "k=0.4, sma_n=20",
+            "oos_pf": 0.9064515574671539,
+            "oos_n_trades": 160
+          },
+          {
+            "params": "k=0.4, sma_n=25",
+            "oos_pf": 1.0093352487489684,
+            "oos_n_trades": 163
+          },
+          {
+            "params": "k=0.5, sma_n=15",
+            "oos_pf": 1.1173967684653772,
+            "oos_n_trades": 131
+          },
+          {
+            "params": "k=0.5, sma_n=20",
+            "oos_pf": 0.9499631576708882,
+            "oos_n_trades": 132
+          },
+          {
+            "params": "k=0.5, sma_n=25",
+            "oos_pf": 0.9975910845744903,
+            "oos_n_trades": 137
+          },
+          {
+            "params": "k=0.6, sma_n=15",
+            "oos_pf": 1.2354794888797245,
+            "oos_n_trades": 102
+          },
+          {
+            "params": "k=0.6, sma_n=20",
+            "oos_pf": 0.9892457319290408,
+            "oos_n_trades": 104
+          },
+          {
+            "params": "k=0.6, sma_n=25",
+            "oos_pf": 1.0473634534710718,
+            "oos_n_trades": 109
+          }
+        ],
+        "share_pf_ge_1": 0.5555555555555556,
+        "n_pass": 5,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "rsi_mr",
+      "strategy_name": "RSI mean reversion",
+      "type": "state",
+      "params": "exit50",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.7823045848448513,
+        "cagr": 0.023498738676026365,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 33,
+        "win_rate": 81.81818181818183,
+        "profit_factor": 4.0036417590280795,
+        "mdd": 29.160087310732084,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.27065698416395884,
+        "exposure": 7.256778309409888,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.018213372403185397
+      },
+      "oos": {
+        "total_return": 0.0011333536903899155,
+        "cagr": 0.0005687740538939945,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 3,
+        "win_rate": 66.66666666666666,
+        "profit_factor": 1.0661742926393358,
+        "mdd": 13.724673821056676,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.06176010971050935,
+        "exposure": 10.159362549800797,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.0006175410077918405,
+        "fee_drag": 0.0012020811448929525
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "exit=38",
+            "oos_pf": 4.993241912367247,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "exit=50",
+            "oos_pf": 1.0661742926393358,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "exit=62",
+            "oos_pf": "inf",
+            "oos_n_trades": 3
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "rsi_mr",
+      "strategy_name": "RSI mean reversion",
+      "type": "state",
+      "params": "exit70",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 1.1833095797987205,
+        "cagr": 0.03188076096137449,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 20,
+        "win_rate": 80.0,
+        "profit_factor": 2.8640204803165,
+        "mdd": 56.47366917817161,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.2725753312260491,
+        "exposure": 42.61562998405103,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.04699027822456983
+      },
+      "oos": {
+        "total_return": 0.18557117896653264,
+        "cagr": 0.08920865280850854,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 3,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 13.724673821056676,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.7496669862265812,
+        "exposure": 20.51792828685259,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.05911968025095082,
+        "fee_drag": 0.0014235393865464907
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "exit=52",
+            "oos_pf": 1.5253937631813284,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "exit=70",
+            "oos_pf": "inf",
+            "oos_n_trades": 3
+          },
+          {
+            "params": "exit=88",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "rsi2_connors",
+      "strategy_name": "Connors RSI(2)",
+      "type": "state",
+      "params": "fixed",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 0.7478611538848314,
+        "cagr": 0.022696312477959335,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 172,
+        "win_rate": 71.51162790697676,
+        "profit_factor": 1.8407937783001098,
+        "mdd": 14.913272065388117,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.4203170020723834,
+        "exposure": 9.425837320574162,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.0033770636630089668
+      },
+      "oos": {
+        "total_return": 0.07585486405052522,
+        "cagr": 0.037385320449587756,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 23,
+        "win_rate": 78.26086956521739,
+        "profit_factor": 2.0134911383058207,
+        "mdd": 6.77973286985627,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.5674280003313276,
+        "exposure": 13.545816733067728,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.0032457386691211116,
+        "fee_drag": 0.00994353500791223
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "bb_mr",
+      "strategy_name": "Bollinger mean reversion",
+      "type": "state",
+      "params": "20-2",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 1.2818436652903986,
+        "cagr": 0.033713068827270876,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 118,
+        "win_rate": 74.57627118644068,
+        "profit_factor": 1.8214974538750763,
+        "mdd": 37.021522867160215,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.312870488105842,
+        "exposure": 21.72248803827751,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.007874237617208894
+      },
+      "oos": {
+        "total_return": 0.10365105033401245,
+        "cagr": 0.05075438903211116,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 12,
+        "win_rate": 75.0,
+        "profit_factor": 2.2974416377694933,
+        "mdd": 10.04160095006018,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.4442006491149892,
+        "exposure": 19.322709163346612,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.008510452565833446,
+        "fee_drag": 0.005310259539605511
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "bb_breakout",
+      "strategy_name": "Bollinger breakout",
+      "type": "state",
+      "params": "20-2",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": -0.015816068851403742,
+        "cagr": -0.0006405450551800751,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 108,
+        "win_rate": 41.66666666666667,
+        "profit_factor": 1.0111389024102229,
+        "mdd": 29.31569917732524,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.021230568210435664,
+        "exposure": 28.58054226475279,
+        "max_consec_loss": 6,
+        "avg_trade_return": 9.847593905219724e-05
+      },
+      "oos": {
+        "total_return": -0.01236622290772571,
+        "cagr": -0.006226979447773617,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 9,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 0.9125940797966832,
+        "mdd": 5.504234269200115,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": -0.07270965430117285,
+        "exposure": 29.681274900398407,
+        "max_consec_loss": 2,
+        "avg_trade_return": -0.0009945091389202349,
+        "fee_drag": 0.0035618891987418966
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "macd",
+      "strategy_name": "MACD signal cross",
+      "type": "state",
+      "params": "12-26-9",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 1.2818698873710734,
+        "cagr": 0.033713546259655836,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 268,
+        "win_rate": 43.656716417910445,
+        "profit_factor": 1.3934254753390731,
+        "mdd": 26.356486529541844,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.3463526382397171,
+        "exposure": 50.70175438596492,
+        "max_consec_loss": 7,
+        "avg_trade_return": 0.0035047100037132327
+      },
+      "oos": {
+        "total_return": -0.003922334434982022,
+        "cagr": -0.0019709074662837,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 24,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 1.0508226326711374,
+        "mdd": 12.976258457389033,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.019861673630506126,
+        "exposure": 41.832669322709165,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.0004978011355159054,
+        "fee_drag": 0.009608392207791083
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "supertrend",
+      "strategy_name": "Supertrend",
+      "type": "state",
+      "params": "10-3",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 1.3127280598128839,
+        "cagr": 0.034271771742430124,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 100,
+        "win_rate": 46.0,
+        "profit_factor": 1.6565085446538186,
+        "mdd": 30.836290347622807,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.36694259609969404,
+        "exposure": 59.66507177033493,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.009705921135417133
+      },
+      "oos": {
+        "total_return": 0.1334709259398359,
+        "cagr": 0.06491165344790883,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 9,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 2.1202274745133938,
+        "mdd": 7.57093085263233,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.7705257636990367,
+        "exposure": 54.38247011952191,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.015689993958845478,
+        "fee_drag": 0.0040878491013938145
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "tsmom",
+      "strategy_name": "Time-series momentum",
+      "type": "state",
+      "params": "n30",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "DEAD",
+      "is": {
+        "total_return": 0.9610711278948543,
+        "cagr": 0.02743821118045986,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 239,
+        "win_rate": 39.33054393305439,
+        "profit_factor": 1.3573542001816505,
+        "mdd": 29.167132691721463,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.3034023535547251,
+        "exposure": 63.0622009569378,
+        "max_consec_loss": 8,
+        "avg_trade_return": 0.0034152761852498823
+      },
+      "oos": {
+        "total_return": -0.02663852525658672,
+        "cagr": -0.013462227240441438,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 24,
+        "win_rate": 20.833333333333336,
+        "profit_factor": 0.9496010775949492,
+        "mdd": 15.930628893593557,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": -0.0932289925948967,
+        "exposure": 65.5378486055777,
+        "max_consec_loss": 8,
+        "avg_trade_return": -0.0005492780378738895,
+        "fee_drag": 0.00938926665320261
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n=22",
+            "oos_pf": 1.4678830773166545,
+            "oos_n_trades": 23
+          },
+          {
+            "params": "n=30",
+            "oos_pf": 0.9496010775949492,
+            "oos_n_trades": 24
+          },
+          {
+            "params": "n=38",
+            "oos_pf": 1.20873584210322,
+            "oos_n_trades": 22
+          }
+        ],
+        "share_pf_ge_1": 0.6666666666666666,
+        "n_pass": 2,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "tsmom",
+      "strategy_name": "Time-series momentum",
+      "type": "state",
+      "params": "n90",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 1.4922838375847953,
+        "cagr": 0.03738461738673937,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 132,
+        "win_rate": 40.909090909090914,
+        "profit_factor": 1.8378969170985833,
+        "mdd": 29.53610645272039,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.39245098503029147,
+        "exposure": 66.45933014354067,
+        "max_consec_loss": 8,
+        "avg_trade_return": 0.008564633714911974
+      },
+      "oos": {
+        "total_return": 0.09375686723864662,
+        "cagr": 0.046015037178981366,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 12,
+        "win_rate": 66.66666666666666,
+        "profit_factor": 2.159741636989508,
+        "mdd": 7.282455230239582,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.4599316844337832,
+        "exposure": 78.28685258964143,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.008065120404007317,
+        "fee_drag": 0.005262653296536968
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n=68",
+            "oos_pf": 1.903699934065097,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n=90",
+            "oos_pf": 2.159741636989508,
+            "oos_n_trades": 12
+          },
+          {
+            "params": "n=112",
+            "oos_pf": 0.9438052330107743,
+            "oos_n_trades": 9
+          }
+        ],
+        "share_pf_ge_1": 0.3333333333333333,
+        "n_pass": 1,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dip_3down",
+      "strategy_name": "Buy the dip (3 down closes)",
+      "type": "state",
+      "params": "fixed",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": 1.0861591150633183,
+        "cagr": 0.02999476245908017,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 329,
+        "win_rate": 63.22188449848024,
+        "profit_factor": 1.5906063554233594,
+        "mdd": 20.49034403081795,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.42952382893659674,
+        "exposure": 8.803827751196172,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.0023360598016088125
+      },
+      "oos": {
+        "total_return": 0.10749733176208132,
+        "cagr": 0.05259105816586862,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 30,
+        "win_rate": 63.33333333333333,
+        "profit_factor": 2.1739401047125786,
+        "mdd": 6.597861636261248,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.5342559172497947,
+        "exposure": 9.163346613545817,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.0034731232919238296,
+        "fee_drag": 0.01337002788677899
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dip_pct",
+      "strategy_name": "Buy the dip (-x% bar)",
+      "type": "holdN",
+      "params": "-5pct-5bar",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.07668225973799037,
+        "cagr": 0.0029739271629853903,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 14,
+        "win_rate": 50.0,
+        "profit_factor": 1.3109974567102272,
+        "mdd": 24.783920502951162,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.07668102744960995,
+        "exposure": 1.291866028708134,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.007411303378749535
+      },
+      "oos": {
+        "total_return": 0.11169976614206512,
+        "cagr": 0.05459416904582848,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 1,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 4.3818997195333225,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.6574255370151999,
+        "exposure": 1.1952191235059761,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.1116997661420649,
+        "fee_drag": 0.00044476886022848383
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "threshold=-0.0625, n_hold=4",
+            "oos_pf": null,
+            "oos_n_trades": 0
+          },
+          {
+            "params": "threshold=-0.0625, n_hold=5",
+            "oos_pf": null,
+            "oos_n_trades": 0
+          },
+          {
+            "params": "threshold=-0.0625, n_hold=6",
+            "oos_pf": null,
+            "oos_n_trades": 0
+          },
+          {
+            "params": "threshold=-0.05, n_hold=4",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "threshold=-0.05, n_hold=5",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "threshold=-0.05, n_hold=6",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "threshold=-0.0375, n_hold=4",
+            "oos_pf": "inf",
+            "oos_n_trades": 3
+          },
+          {
+            "params": "threshold=-0.0375, n_hold=5",
+            "oos_pf": 6.067113984996539,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "threshold=-0.0375, n_hold=6",
+            "oos_pf": "inf",
+            "oos_n_trades": 2
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "buy_and_hold",
+      "strategy_name": "Buy & hold (reference)",
+      "type": "reference",
+      "params": "-",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": null,
+      "is": {
+        "total_return": 3.0719626135474574,
+        "mdd": 56.473669178171626
+      },
+      "oos": {
+        "total_return": 0.2017053934746631,
+        "mdd": 18.9989041295049,
+        "fee_drag": 0.0004807783130522658
+      },
+      "suspicious": false,
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dca_weekly",
+      "strategy_name": "Weekly DCA (reference)",
+      "type": "reference",
+      "params": "-",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": null,
+      "is": {
+        "total_return": 2.7478612719988003,
+        "mdd": 56.31661284174405
+      },
+      "oos": {
+        "total_return": 0.10266238328880761,
+        "mdd": 17.01510383446363,
+        "fee_drag": 0.00022053247665776432
+      },
+      "suspicious": false,
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "sma_cross",
+      "strategy_name": "SMA crossover",
+      "type": "state",
+      "params": "10-50",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 1.6585348152774175,
+        "cagr": 0.04008052702596587,
+        "bh_return": 4.371418203617642,
+        "n_trades": 79,
+        "win_rate": 48.10126582278481,
+        "profit_factor": 1.6312222388331208,
+        "mdd": 50.14615756862541,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.32913184326472295,
+        "exposure": 63.63636363636363,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.016565895157905863
+      },
+      "oos": {
+        "total_return": 0.19209891388091593,
+        "cagr": 0.09221506542527358,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 2.5089571487756186,
+        "mdd": 11.670785549600781,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.6617342269507489,
+        "exposure": 68.92430278884463,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.02987955951761732,
+        "fee_drag": 0.0033425543957843473
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=8, n_slow=38",
+            "oos_pf": 4.147181001643897,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_fast=8, n_slow=50",
+            "oos_pf": 3.149618429252728,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_fast=8, n_slow=62",
+            "oos_pf": 3.590326762087882,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_fast=10, n_slow=38",
+            "oos_pf": 3.083632305844976,
+            "oos_n_trades": 6
+          },
+          {
+            "params": "n_fast=10, n_slow=50",
+            "oos_pf": 2.5089571487756186,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_fast=10, n_slow=62",
+            "oos_pf": 2.980422442127251,
+            "oos_n_trades": 6
+          },
+          {
+            "params": "n_fast=12, n_slow=38",
+            "oos_pf": 3.387801836415708,
+            "oos_n_trades": 6
+          },
+          {
+            "params": "n_fast=12, n_slow=50",
+            "oos_pf": 2.759036280579652,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_fast=12, n_slow=62",
+            "oos_pf": 5.409115938164314,
+            "oos_n_trades": 4
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "sma_cross",
+      "strategy_name": "SMA crossover",
+      "type": "state",
+      "params": "20-100",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 4.442071659284617,
+        "cagr": 0.07046232376019645,
+        "bh_return": 4.371418203617642,
+        "n_trades": 33,
+        "win_rate": 54.54545454545454,
+        "profit_factor": 3.0728193100527297,
+        "mdd": 31.005696670456206,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.5081185712905574,
+        "exposure": 67.54385964912281,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.06664336232056607
+      },
+      "oos": {
+        "total_return": 0.13504995155335164,
+        "cagr": 0.06565610874046279,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 3,
+        "win_rate": 66.66666666666666,
+        "profit_factor": 2.859347202755967,
+        "mdd": 12.588970004624667,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.468924072204176,
+        "exposure": 76.89243027888446,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.04925624952435511,
+        "fee_drag": 0.0013628775230041246
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=15, n_slow=75",
+            "oos_pf": 1.4353807613242338,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_fast=15, n_slow=100",
+            "oos_pf": 2.2927932686942634,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=15, n_slow=125",
+            "oos_pf": 2.825283706677985,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=20, n_slow=75",
+            "oos_pf": 1.254662994954564,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_fast=20, n_slow=100",
+            "oos_pf": 2.859347202755967,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=20, n_slow=125",
+            "oos_pf": 2.2351269307495905,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=25, n_slow=75",
+            "oos_pf": 1.5711141496460264,
+            "oos_n_trades": 4
+          },
+          {
+            "params": "n_fast=25, n_slow=100",
+            "oos_pf": 1.832849051927681,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=25, n_slow=125",
+            "oos_pf": 1.9743788338451238,
+            "oos_n_trades": 3
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "sma_cross",
+      "strategy_name": "SMA crossover",
+      "type": "state",
+      "params": "50-200",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 11.644653959653239,
+        "cagr": 0.10735576055719154,
+        "bh_return": 4.371418203617642,
+        "n_trades": 16,
+        "win_rate": 62.5,
+        "profit_factor": 12.331730906130923,
+        "mdd": 28.559369523153542,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.7275299839306396,
+        "exposure": 68.80382775119617,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.19771064240551123
+      },
+      "oos": {
+        "total_return": 0.06306990576870652,
+        "cagr": 0.03117843958332367,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 2,
+        "win_rate": 50.0,
+        "profit_factor": 1.7363937865111434,
+        "mdd": 22.883306921571034,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.24783531171589093,
+        "exposure": 90.2390438247012,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.04384748422780915,
+        "fee_drag": 0.0008507962090658072
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=38, n_slow=150",
+            "oos_pf": 0.6968053293601902,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=38, n_slow=200",
+            "oos_pf": 1.3984597141206268,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=38, n_slow=250",
+            "oos_pf": 1.6046757978609876,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=50, n_slow=150",
+            "oos_pf": 0.11030778845160256,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=50, n_slow=200",
+            "oos_pf": 1.7363937865111434,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=50, n_slow=250",
+            "oos_pf": 1.911564414779818,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=62, n_slow=150",
+            "oos_pf": 0.1936284785343387,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_fast=62, n_slow=200",
+            "oos_pf": 1.5004517155874397,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_fast=62, n_slow=250",
+            "oos_pf": 2.858418284384849,
+            "oos_n_trades": 2
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "ema_cross",
+      "strategy_name": "EMA crossover",
+      "type": "state",
+      "params": "12-26",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 3.095177254059603,
+        "cagr": 0.058298278202990605,
+        "bh_return": 4.371418203617642,
+        "n_trades": 101,
+        "win_rate": 45.54455445544555,
+        "profit_factor": 1.8302801809690092,
+        "mdd": 34.66193392851932,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.44178294132860435,
+        "exposure": 64.37001594896333,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.016882205838427013
+      },
+      "oos": {
+        "total_return": 0.14016785281595046,
+        "cagr": 0.06806548179299532,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 8,
+        "win_rate": 25.0,
+        "profit_factor": 1.9142091770111638,
+        "mdd": 13.043860875188907,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.5241326544904024,
+        "exposure": 68.52589641434263,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.020381658620563278,
+        "fee_drag": 0.0036543810690425893
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=9, n_slow=20",
+            "oos_pf": 2.211011079806134,
+            "oos_n_trades": 13
+          },
+          {
+            "params": "n_fast=9, n_slow=26",
+            "oos_pf": 2.7201035290091813,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_fast=9, n_slow=32",
+            "oos_pf": 2.624754191354404,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_fast=12, n_slow=20",
+            "oos_pf": 3.7669773936849027,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_fast=12, n_slow=26",
+            "oos_pf": 1.9142091770111638,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_fast=12, n_slow=32",
+            "oos_pf": 2.4562452454461727,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_fast=15, n_slow=20",
+            "oos_pf": 2.270729946532647,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_fast=15, n_slow=26",
+            "oos_pf": 2.593218872378978,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_fast=15, n_slow=32",
+            "oos_pf": 2.6767814682770736,
+            "oos_n_trades": 7
+          }
+        ],
+        "share_pf_ge_1": 0.2222222222222222,
+        "n_pass": 2,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "above_sma",
+      "strategy_name": "Price above SMA",
+      "type": "state",
+      "params": "n200",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 6.809481637543959,
+        "cagr": 0.08611478358779334,
+        "bh_return": 4.371418203617642,
+        "n_trades": 79,
+        "win_rate": 26.582278481012654,
+        "profit_factor": 3.5014151138334473,
+        "mdd": 26.56771542764107,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.6345755928067669,
+        "exposure": 69.64912280701753,
+        "max_consec_loss": 9,
+        "avg_trade_return": 0.035257906288649776
+      },
+      "oos": {
+        "total_return": 0.16186614680345124,
+        "cagr": 0.07822113864550251,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 4,
+        "win_rate": 50.0,
+        "profit_factor": 3.140608690284979,
+        "mdd": 14.823735530704008,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.5166747570828365,
+        "exposure": 84.86055776892431,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.041816576166928715,
+        "fee_drag": 0.001860473841863497
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n=150",
+            "oos_pf": 2.608002385900906,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n=200",
+            "oos_pf": 3.140608690284979,
+            "oos_n_trades": 4
+          },
+          {
+            "params": "n=250",
+            "oos_pf": 1.8313998006690384,
+            "oos_n_trades": 8
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "above_sma",
+      "strategy_name": "Price above SMA",
+      "type": "state",
+      "params": "n50",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 3.0165676913095956,
+        "cagr": 0.05747418443887087,
+        "bh_return": 4.371418203617642,
+        "n_trades": 200,
+        "win_rate": 29.5,
+        "profit_factor": 1.692633334519239,
+        "mdd": 46.620594717715036,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.4451718945558658,
+        "exposure": 63.49282296650718,
+        "max_consec_loss": 14,
+        "avg_trade_return": 0.008454118005151777
+      },
+      "oos": {
+        "total_return": 0.14620248607447728,
+        "cagr": 0.0708995190871442,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 22,
+        "win_rate": 22.727272727272727,
+        "profit_factor": 1.7402353848651388,
+        "mdd": 12.847956483703815,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.5495976105134466,
+        "exposure": 65.73705179282868,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.007927058827906256,
+        "fee_drag": 0.010131093444450956
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n=38",
+            "oos_pf": 2.632516977964263,
+            "oos_n_trades": 24
+          },
+          {
+            "params": "n=50",
+            "oos_pf": 1.7402353848651388,
+            "oos_n_trades": 22
+          },
+          {
+            "params": "n=62",
+            "oos_pf": 2.3159755995577935,
+            "oos_n_trades": 17
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "donchian",
+      "strategy_name": "Donchian/Turtle breakout",
+      "type": "state",
+      "params": "20-10",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 1.5519897054191034,
+        "cagr": 0.03837214238096398,
+        "bh_return": 4.371418203617642,
+        "n_trades": 107,
+        "win_rate": 51.4018691588785,
+        "profit_factor": 1.6187294131509922,
+        "mdd": 44.66525475944135,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.35031853879377906,
+        "exposure": 48.9792663476874,
+        "max_consec_loss": 5,
+        "avg_trade_return": 0.010753970334936804
+      },
+      "oos": {
+        "total_return": 0.16403768881701652,
+        "cagr": 0.07923228688124406,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 10,
+        "win_rate": 40.0,
+        "profit_factor": 2.0208604928649425,
+        "mdd": 11.092762687077872,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.7380318422406592,
+        "exposure": 44.42231075697211,
+        "max_consec_loss": 3,
+        "avg_trade_return": 0.017970467580600336,
+        "fee_drag": 0.004665475547935838
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_high=15, n_low=8",
+            "oos_pf": 2.1731782908635537,
+            "oos_n_trades": 11
+          },
+          {
+            "params": "n_high=15, n_low=10",
+            "oos_pf": 2.2463938717933916,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_high=15, n_low=12",
+            "oos_pf": 2.8426675031169912,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_high=20, n_low=8",
+            "oos_pf": 1.9527611825012958,
+            "oos_n_trades": 11
+          },
+          {
+            "params": "n_high=20, n_low=10",
+            "oos_pf": 2.0208604928649425,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_high=20, n_low=12",
+            "oos_pf": 2.5599248098693765,
+            "oos_n_trades": 7
+          },
+          {
+            "params": "n_high=25, n_low=8",
+            "oos_pf": 1.8832050982271817,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_high=25, n_low=10",
+            "oos_pf": 2.1490052917256257,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_high=25, n_low=12",
+            "oos_pf": 3.0365974511125424,
+            "oos_n_trades": 6
+          }
+        ],
+        "share_pf_ge_1": 0.5555555555555556,
+        "n_pass": 5,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "donchian",
+      "strategy_name": "Donchian/Turtle breakout",
+      "type": "state",
+      "params": "55-20",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.9785077674727471,
+        "cagr": 0.02780381589867731,
+        "bh_return": 4.371418203617642,
+        "n_trades": 58,
+        "win_rate": 55.172413793103445,
+        "profit_factor": 1.6574567082669727,
+        "mdd": 45.06127594367264,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.29292623737529616,
+        "exposure": 46.459330143540676,
+        "max_consec_loss": 5,
+        "avg_trade_return": 0.014725781776610767
+      },
+      "oos": {
+        "total_return": 0.11098146501523187,
+        "cagr": 0.0542520548362726,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 5,
+        "win_rate": 40.0,
+        "profit_factor": 1.9873998977689276,
+        "mdd": 11.349817232780612,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.45864569556908025,
+        "exposure": 54.38247011952191,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.02453992393275748,
+        "fee_drag": 0.002224186404696349
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_high=41, n_low=15",
+            "oos_pf": 2.290547589973985,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_high=41, n_low=20",
+            "oos_pf": 2.31690567493084,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_high=41, n_low=25",
+            "oos_pf": 1.7083473189352154,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_high=55, n_low=15",
+            "oos_pf": 1.9647904079155256,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_high=55, n_low=20",
+            "oos_pf": 1.9873998977689276,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_high=55, n_low=25",
+            "oos_pf": 1.4355372456222315,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "n_high=69, n_low=15",
+            "oos_pf": 2.882740005125651,
+            "oos_n_trades": 4
+          },
+          {
+            "params": "n_high=69, n_low=20",
+            "oos_pf": 2.9364029654705774,
+            "oos_n_trades": 4
+          },
+          {
+            "params": "n_high=69, n_low=25",
+            "oos_pf": 1.9022071703695682,
+            "oos_n_trades": 4
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "vol_breakout",
+      "strategy_name": "Larry Williams volatility breakout",
+      "type": "onebar",
+      "params": "k0.5",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 5.763678023425342,
+        "cagr": 0.07985689016189346,
+        "bh_return": 4.371418203617642,
+        "n_trades": 2609,
+        "win_rate": 54.73361441165198,
+        "profit_factor": 1.208045714368504,
+        "mdd": 36.29531926091316,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.6005233030347081,
+        "exposure": 68.85167464114834,
+        "max_consec_loss": 8,
+        "avg_trade_return": 0.0008266298662696547
+      },
+      "oos": {
+        "total_return": 0.14677148312550004,
+        "cagr": 0.0711663527041968,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 210,
+        "win_rate": 54.761904761904766,
+        "profit_factor": 1.1983834546654257,
+        "mdd": 11.381548749775593,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.604780965443258,
+        "exposure": 68.92430278884463,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.0007227014514203246,
+        "fee_drag": 0.10049031791471985
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "k=0.4",
+            "oos_pf": 1.2376806466965768,
+            "oos_n_trades": 253
+          },
+          {
+            "params": "k=0.5",
+            "oos_pf": 1.1983834546654257,
+            "oos_n_trades": 210
+          },
+          {
+            "params": "k=0.6",
+            "oos_pf": 1.430852177239348,
+            "oos_n_trades": 167
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "vol_breakout",
+      "strategy_name": "Larry Williams volatility breakout",
+      "type": "onebar",
+      "params": "k0.7",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": 3.0729716221620524,
+        "cagr": 0.05806703754577769,
+        "bh_return": 4.371418203617642,
+        "n_trades": 1732,
+        "win_rate": 55.023094688221704,
+        "profit_factor": 1.24662672336722,
+        "mdd": 21.166759935902736,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.5674270594649464,
+        "exposure": 50.12759170653908,
+        "max_consec_loss": 8,
+        "avg_trade_return": 0.0008932862804178122
+      },
+      "oos": {
+        "total_return": 0.13759162919628154,
+        "cagr": 0.0668533383338914,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 134,
+        "win_rate": 60.447761194029844,
+        "profit_factor": 1.3418296056580237,
+        "mdd": 7.444543495502631,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.7305357233161058,
+        "exposure": 49.60159362549801,
+        "max_consec_loss": 3,
+        "avg_trade_return": 0.0010103826771569759,
+        "fee_drag": 0.06263863168343109
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "k=0.6",
+            "oos_pf": 1.430852177239348,
+            "oos_n_trades": 167
+          },
+          {
+            "params": "k=0.7",
+            "oos_pf": 1.3418296056580237,
+            "oos_n_trades": 134
+          },
+          {
+            "params": "k=0.8",
+            "oos_pf": 1.4572728782571265,
+            "oos_n_trades": 104
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "vol_breakout_trend",
+      "strategy_name": "Volatility breakout + trend filter",
+      "type": "onebar",
+      "params": "k0.5-sma20",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "DEAD",
+      "is": {
+        "total_return": 2.3206623028200415,
+        "cagr": 0.04941856857364235,
+        "bh_return": 4.371418203617642,
+        "n_trades": 1578,
+        "win_rate": 54.49936628643853,
+        "profit_factor": 1.2733182785395067,
+        "mdd": 20.928970587229234,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.6286785404449307,
+        "exposure": 41.770334928229666,
+        "max_consec_loss": 8,
+        "avg_trade_return": 0.0008114921528429596
+      },
+      "oos": {
+        "total_return": -0.029271617432262587,
+        "cagr": -0.014802815114074441,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 122,
+        "win_rate": 50.81967213114754,
+        "profit_factor": 0.9331806084071175,
+        "mdd": 10.40591027991028,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": -0.17312052646585982,
+        "exposure": 41.235059760956176,
+        "max_consec_loss": 4,
+        "avg_trade_return": -0.00020877968491645645,
+        "fee_drag": 0.048546445156790186
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "k=0.4, sma_n=15",
+            "oos_pf": 1.0877278396169336,
+            "oos_n_trades": 148
+          },
+          {
+            "params": "k=0.4, sma_n=20",
+            "oos_pf": 1.0945742249456467,
+            "oos_n_trades": 148
+          },
+          {
+            "params": "k=0.4, sma_n=25",
+            "oos_pf": 1.2563342004694762,
+            "oos_n_trades": 149
+          },
+          {
+            "params": "k=0.5, sma_n=15",
+            "oos_pf": 0.9554912855461918,
+            "oos_n_trades": 121
+          },
+          {
+            "params": "k=0.5, sma_n=20",
+            "oos_pf": 0.9331806084071175,
+            "oos_n_trades": 122
+          },
+          {
+            "params": "k=0.5, sma_n=25",
+            "oos_pf": 1.2174114693141123,
+            "oos_n_trades": 122
+          },
+          {
+            "params": "k=0.6, sma_n=15",
+            "oos_pf": 0.9684765692605017,
+            "oos_n_trades": 95
+          },
+          {
+            "params": "k=0.6, sma_n=20",
+            "oos_pf": 0.994834854858554,
+            "oos_n_trades": 98
+          },
+          {
+            "params": "k=0.6, sma_n=25",
+            "oos_pf": 1.247501878707259,
+            "oos_n_trades": 100
+          }
+        ],
+        "share_pf_ge_1": 0.5555555555555556,
+        "n_pass": 5,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "rsi_mr",
+      "strategy_name": "RSI mean reversion",
+      "type": "state",
+      "params": "exit50",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.6079048200896335,
+        "cagr": 0.019271519097693313,
+        "bh_return": 4.371418203617642,
+        "n_trades": 31,
+        "win_rate": 80.64516129032258,
+        "profit_factor": 2.0148697791115464,
+        "mdd": 47.49649188915036,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.20280743621690278,
+        "exposure": 8.564593301435407,
+        "max_consec_loss": 3,
+        "avg_trade_return": 0.01923796873114929
+      },
+      "oos": {
+        "total_return": 0.05837422199583964,
+        "cagr": 0.028889437815459384,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 3,
+        "win_rate": 66.66666666666666,
+        "profit_factor": 6.0054896438124485,
+        "mdd": 15.685160952613975,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.2614063345986319,
+        "exposure": 11.553784860557768,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.0196636228861861,
+        "fee_drag": 0.0012708114176918084
+      },
+      "suspicious": true,
+      "robustness": {
+        "grid": [
+          {
+            "params": "exit=38",
+            "oos_pf": 6.8674134492466905,
+            "oos_n_trades": 5
+          },
+          {
+            "params": "exit=50",
+            "oos_pf": 6.0054896438124485,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "exit=62",
+            "oos_pf": 26.666556610478484,
+            "oos_n_trades": 3
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "rsi_mr",
+      "strategy_name": "RSI mean reversion",
+      "type": "state",
+      "params": "exit70",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.6028642413090259,
+        "cagr": 0.01914290245268413,
+        "bh_return": 4.371418203617642,
+        "n_trades": 21,
+        "win_rate": 80.95238095238095,
+        "profit_factor": 1.8079092997976223,
+        "mdd": 77.81851658732558,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.195696556112258,
+        "exposure": 36.730462519936204,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.039672566063024946
+      },
+      "oos": {
+        "total_return": 0.22310773994728805,
+        "cagr": 0.10638579126154246,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 3,
+        "win_rate": 66.66666666666666,
+        "profit_factor": 34.349156413166924,
+        "mdd": 15.685160952613975,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.7152970548528549,
+        "exposure": 15.338645418326694,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.07094687503181274,
+        "fee_drag": 0.0014686102974641457
+      },
+      "suspicious": true,
+      "robustness": {
+        "grid": [
+          {
+            "params": "exit=52",
+            "oos_pf": 3.7163645113641244,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "exit=70",
+            "oos_pf": 34.349156413166924,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "exit=88",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "rsi2_connors",
+      "strategy_name": "Connors RSI(2)",
+      "type": "state",
+      "params": "fixed",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 1.2327006657489368,
+        "cagr": 0.03280892421753956,
+        "bh_return": 4.371418203617642,
+        "n_trades": 187,
+        "win_rate": 67.37967914438502,
+        "profit_factor": 1.9474643353310344,
+        "mdd": 13.940230762741123,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.47803804520809123,
+        "exposure": 11.164274322169058,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.00444729649336937
+      },
+      "oos": {
+        "total_return": 0.05598434742534608,
+        "cagr": 0.027722505186771773,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 22,
+        "win_rate": 68.18181818181817,
+        "profit_factor": 1.4762561830012337,
+        "mdd": 8.818038905990665,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.3186022510891592,
+        "exposure": 15.53784860557769,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.0026834592890488495,
+        "fee_drag": 0.009333670297892782
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "bb_mr",
+      "strategy_name": "Bollinger mean reversion",
+      "type": "state",
+      "params": "20-2",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 1.3400496048671715,
+        "cagr": 0.03476008455138757,
+        "bh_return": 4.371418203617642,
+        "n_trades": 110,
+        "win_rate": 75.45454545454545,
+        "profit_factor": 1.6528217022021519,
+        "mdd": 49.871009328295514,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.28006116918423846,
+        "exposure": 21.21212121212121,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.009685803797932593
+      },
+      "oos": {
+        "total_return": 0.03892548718661337,
+        "cagr": 0.01935448237047588,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 8,
+        "win_rate": 75.0,
+        "profit_factor": 1.4627178052471421,
+        "mdd": 16.146411365572177,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.19643372946320983,
+        "exposure": 21.91235059760956,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.005407276212199039,
+        "fee_drag": 0.0033298865804225475
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "bb_breakout",
+      "strategy_name": "Bollinger breakout",
+      "type": "state",
+      "params": "20-2",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": -0.07717501051268505,
+        "cagr": -0.003222793954670067,
+        "bh_return": 4.371418203617642,
+        "n_trades": 118,
+        "win_rate": 43.22033898305085,
+        "profit_factor": 1.005917103471298,
+        "mdd": 49.08475956143504,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.023693953509179053,
+        "exposure": 31.547049441786285,
+        "max_consec_loss": 10,
+        "avg_trade_return": 8.535788413153411e-05
+      },
+      "oos": {
+        "total_return": 0.14097555960043584,
+        "cagr": 0.06844523640267175,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 8,
+        "win_rate": 37.5,
+        "profit_factor": 2.526370745876248,
+        "mdd": 6.767467519124992,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.7563471176173975,
+        "exposure": 31.673306772908365,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.01817569552734842,
+        "fee_drag": 0.003656969870657889
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "macd",
+      "strategy_name": "MACD signal cross",
+      "type": "state",
+      "params": "12-26-9",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 0.18918401273182517,
+        "cagr": 0.0069881599808918615,
+        "bh_return": 4.371418203617642,
+        "n_trades": 251,
+        "win_rate": 44.6215139442231,
+        "profit_factor": 1.1281094857007974,
+        "mdd": 75.41231359684973,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.12590614217371193,
+        "exposure": 51.515151515151516,
+        "max_consec_loss": 9,
+        "avg_trade_return": 0.0022713986207424076
+      },
+      "oos": {
+        "total_return": 0.006595941547252959,
+        "cagr": 0.003305689717955973,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 19,
+        "win_rate": 26.31578947368421,
+        "profit_factor": 1.122735199204354,
+        "mdd": 21.700761200927232,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.08932610968917325,
+        "exposure": 45.0199203187251,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.0021926156852658937,
+        "fee_drag": 0.007679273534712205
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "supertrend",
+      "strategy_name": "Supertrend",
+      "type": "state",
+      "params": "10-3",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 2.1611114608457913,
+        "cagr": 0.04734377432142889,
+        "bh_return": 4.371418203617642,
+        "n_trades": 96,
+        "win_rate": 48.95833333333333,
+        "profit_factor": 1.6936699554526116,
+        "mdd": 47.84653545198928,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.38057972536849116,
+        "exposure": 58.1658692185008,
+        "max_consec_loss": 5,
+        "avg_trade_return": 0.014769637205766068
+      },
+      "oos": {
+        "total_return": 0.26359975591005336,
+        "cagr": 0.12462355661944158,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 8,
+        "win_rate": 50.0,
+        "profit_factor": 2.8881234785285166,
+        "mdd": 11.969354343171778,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 1.0451346783348856,
+        "exposure": 51.19521912350598,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.033495331252335336,
+        "fee_drag": 0.004049995810212259
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "tsmom",
+      "strategy_name": "Time-series momentum",
+      "type": "state",
+      "params": "n30",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 2.1148986283403635,
+        "cagr": 0.04672403288819682,
+        "bh_return": 4.371418203617642,
+        "n_trades": 222,
+        "win_rate": 44.5945945945946,
+        "profit_factor": 1.4873468498198057,
+        "mdd": 52.49767360488165,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.37022285253210535,
+        "exposure": 62.50398724082935,
+        "max_consec_loss": 8,
+        "avg_trade_return": 0.006482035043150306
+      },
+      "oos": {
+        "total_return": 0.17268317211845163,
+        "cagr": 0.0832486505909853,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 24,
+        "win_rate": 41.66666666666667,
+        "profit_factor": 1.6539377681112604,
+        "mdd": 12.443826607691177,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.6265070190079756,
+        "exposure": 63.94422310756972,
+        "max_consec_loss": 3,
+        "avg_trade_return": 0.008492627826319021,
+        "fee_drag": 0.01131196917943078
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n=22",
+            "oos_pf": 1.4883304121173087,
+            "oos_n_trades": 25
+          },
+          {
+            "params": "n=30",
+            "oos_pf": 1.6539377681112604,
+            "oos_n_trades": 24
+          },
+          {
+            "params": "n=38",
+            "oos_pf": 1.5103802593266955,
+            "oos_n_trades": 25
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "tsmom",
+      "strategy_name": "Time-series momentum",
+      "type": "state",
+      "params": "n90",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 4.246258170566635,
+        "cagr": 0.0688869051939538,
+        "bh_return": 4.371418203617642,
+        "n_trades": 95,
+        "win_rate": 41.05263157894737,
+        "profit_factor": 2.261727569795258,
+        "mdd": 48.525405780794514,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.5093521533596448,
+        "exposure": 68.9792663476874,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.024703356047968552
+      },
+      "oos": {
+        "total_return": 0.1105315789169119,
+        "cagr": 0.054037725885653254,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 11,
+        "win_rate": 18.181818181818183,
+        "profit_factor": 1.9543461765088264,
+        "mdd": 11.9869206833917,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.40638691273434585,
+        "exposure": 76.49402390438247,
+        "max_consec_loss": 5,
+        "avg_trade_return": 0.0110816290390774,
+        "fee_drag": 0.004897104742303426
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n=68",
+            "oos_pf": 1.8259871056910184,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n=90",
+            "oos_pf": 1.9543461765088264,
+            "oos_n_trades": 11
+          },
+          {
+            "params": "n=112",
+            "oos_pf": 1.5306111443656027,
+            "oos_n_trades": 8
+          }
+        ],
+        "share_pf_ge_1": 0.3333333333333333,
+        "n_pass": 1,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dip_3down",
+      "strategy_name": "Buy the dip (3 down closes)",
+      "type": "state",
+      "params": "fixed",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 3.9969026771812866,
+        "cagr": 0.06679693264650033,
+        "bh_return": 4.371418203617642,
+        "n_trades": 321,
+        "win_rate": 65.10903426791276,
+        "profit_factor": 1.9584903423174485,
+        "mdd": 19.860832328476196,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.6193806051144627,
+        "exposure": 8.899521531100477,
+        "max_consec_loss": 5,
+        "avg_trade_return": 0.005319048051350697
+      },
+      "oos": {
+        "total_return": 0.13775494424665946,
+        "cagr": 0.06693022054084286,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 26,
+        "win_rate": 69.23076923076923,
+        "profit_factor": 2.489354242021789,
+        "mdd": 6.403857438180438,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.9869694692784441,
+        "exposure": 8.565737051792828,
+        "max_consec_loss": 3,
+        "avg_trade_return": 0.0050777636319736235,
+        "fee_drag": 0.011894395225974241
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dip_pct",
+      "strategy_name": "Buy the dip (-x% bar)",
+      "type": "holdN",
+      "params": "-5pct-5bar",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.45898869461443614,
+        "cagr": 0.015297868803447301,
+        "bh_return": 4.371418203617642,
+        "n_trades": 45,
+        "win_rate": 60.0,
+        "profit_factor": 1.4631415360003115,
+        "mdd": 34.580781394999114,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.18307854576043844,
+        "exposure": 4.258373205741626,
+        "max_consec_loss": 3,
+        "avg_trade_return": 0.010537437791209123
+      },
+      "oos": {
+        "total_return": 0.06885066521891714,
+        "cagr": 0.033989478559090625,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 3,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 5.0584771327191085,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.37383676661847465,
+        "exposure": 3.5856573705179287,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.02257331708226758,
+        "fee_drag": 0.0012833906957845365
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "threshold=-0.0625, n_hold=4",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "threshold=-0.0625, n_hold=5",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "threshold=-0.0625, n_hold=6",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "threshold=-0.05, n_hold=4",
+            "oos_pf": 98.2496170608946,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "threshold=-0.05, n_hold=5",
+            "oos_pf": "inf",
+            "oos_n_trades": 3
+          },
+          {
+            "params": "threshold=-0.05, n_hold=6",
+            "oos_pf": "inf",
+            "oos_n_trades": 3
+          },
+          {
+            "params": "threshold=-0.0375, n_hold=4",
+            "oos_pf": 64.308252077194,
+            "oos_n_trades": 6
+          },
+          {
+            "params": "threshold=-0.0375, n_hold=5",
+            "oos_pf": 7.423993987919079,
+            "oos_n_trades": 6
+          },
+          {
+            "params": "threshold=-0.0375, n_hold=6",
+            "oos_pf": "inf",
+            "oos_n_trades": 5
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "buy_and_hold",
+      "strategy_name": "Buy & hold (reference)",
+      "type": "reference",
+      "params": "-",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": null,
+      "is": {
+        "total_return": 4.371418203617642,
+        "mdd": 82.96390703529309
+      },
+      "oos": {
+        "total_return": 0.25720374440645677,
+        "mdd": 22.88330692157109,
+        "fee_drag": 0.0005029820941813146
+      },
+      "suspicious": false,
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dca_weekly",
+      "strategy_name": "Weekly DCA (reference)",
+      "type": "reference",
+      "params": "-",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": null,
+      "is": {
+        "total_return": 7.017241677238797,
+        "mdd": 62.846472354820484
+      },
+      "oos": {
+        "total_return": 0.10317032061737264,
+        "mdd": 22.48733008356123,
+        "fee_drag": 0.00022063406412309305
+      },
+      "suspicious": false,
+      "edition": "stocks"
+    }
+  ],
+  "popular_combos": [
+    {
+      "strategy_id": "ema_9_21",
+      "strategy_name": "EMA 9/21 crossover",
+      "type": "state",
+      "params": "9-21",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 1.1624370948489635,
+        "cagr": 0.031482450450314614,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 131,
+        "win_rate": 41.98473282442748,
+        "profit_factor": 1.5387749037804705,
+        "mdd": 28.638998855974883,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.33829958497660134,
+        "exposure": 64.00318979266348,
+        "max_consec_loss": 7,
+        "avg_trade_return": 0.006969694713610709
+      },
+      "oos": {
+        "total_return": 0.17940701595396646,
+        "cagr": 0.08636210981748249,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 10,
+        "win_rate": 40.0,
+        "profit_factor": 2.6820146172897963,
+        "mdd": 6.166832007030221,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.9062166013073444,
+        "exposure": 68.12749003984064,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.018892622324551977,
+        "fee_drag": 0.004727075976027839
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=7, n_slow=16",
+            "oos_pf": 1.5920941576153063,
+            "oos_n_trades": 15
+          },
+          {
+            "params": "n_fast=7, n_slow=21",
+            "oos_pf": 1.8200859427396765,
+            "oos_n_trades": 12
+          },
+          {
+            "params": "n_fast=7, n_slow=26",
+            "oos_pf": 2.1874877972293483,
+            "oos_n_trades": 11
+          },
+          {
+            "params": "n_fast=9, n_slow=16",
+            "oos_pf": 1.9875725096262462,
+            "oos_n_trades": 13
+          },
+          {
+            "params": "n_fast=9, n_slow=21",
+            "oos_pf": 2.6820146172897963,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_fast=9, n_slow=26",
+            "oos_pf": 2.676899018959538,
+            "oos_n_trades": 11
+          },
+          {
+            "params": "n_fast=11, n_slow=16",
+            "oos_pf": 2.2790705283566655,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_fast=11, n_slow=21",
+            "oos_pf": 2.787395785757919,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_fast=11, n_slow=26",
+            "oos_pf": 3.664112184058703,
+            "oos_n_trades": 8
+          }
+        ],
+        "share_pf_ge_1": 0.8888888888888888,
+        "n_pass": 8,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "ema200_macd",
+      "strategy_name": "EMA200 trend + MACD cross",
+      "type": "state",
+      "params": "ema200-macd12.26.9",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 0.583849585694425,
+        "cagr": 0.01865420003729179,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 243,
+        "win_rate": 42.79835390946502,
+        "profit_factor": 1.3040285509548613,
+        "mdd": 13.451479353829686,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.3006412454672186,
+        "exposure": 38.229665071770334,
+        "max_consec_loss": 7,
+        "avg_trade_return": 0.00212898573839701
+      },
+      "oos": {
+        "total_return": 0.03809213095391595,
+        "cagr": 0.018943942711302286,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 24,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 1.308056371259503,
+        "mdd": 7.717604096301622,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.310162088625862,
+        "exposure": 37.64940239043825,
+        "max_consec_loss": 4,
+        "avg_trade_return": 0.0019157792920478551,
+        "fee_drag": 0.010013673317702976
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_ema=150",
+            "oos_pf": 1.0784021008627331,
+            "oos_n_trades": 22
+          },
+          {
+            "params": "n_ema=200",
+            "oos_pf": 1.308056371259503,
+            "oos_n_trades": 24
+          },
+          {
+            "params": "n_ema=250",
+            "oos_pf": 0.8917431835303513,
+            "oos_n_trades": 24
+          }
+        ],
+        "share_pf_ge_1": 0.6666666666666666,
+        "n_pass": 2,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "rsi_uptrend",
+      "strategy_name": "RSI dip in uptrend",
+      "type": "state",
+      "params": "rsi14-sma200",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.04229560010589184,
+        "cagr": 0.0016663386811059944,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 10,
+        "win_rate": 40.0,
+        "profit_factor": 1.3770137417854191,
+        "mdd": 9.185899028480172,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.07117827991395138,
+        "exposure": 2.934609250398724,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.005061185367627463
+      },
+      "oos": {
+        "total_return": 0.0,
+        "cagr": 0.0,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": null,
+        "mdd": 0.0,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.0,
+        "exposure": 0.0,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.0,
+        "fee_drag": 0.0
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_sma=150",
+            "oos_pf": null,
+            "oos_n_trades": 0
+          },
+          {
+            "params": "n_sma=200",
+            "oos_pf": null,
+            "oos_n_trades": 0
+          },
+          {
+            "params": "n_sma=250",
+            "oos_pf": 0.0,
+            "oos_n_trades": 1
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "bb_squeeze",
+      "strategy_name": "Bollinger squeeze breakout",
+      "type": "state",
+      "params": "bb20.2-look120-conf5",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": -0.17116189408721716,
+        "cagr": -0.007516753359100736,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 24,
+        "win_rate": 20.833333333333336,
+        "profit_factor": 0.3993958074481995,
+        "mdd": 26.74644469971047,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": -0.2560474548896909,
+        "exposure": 4.848484848484849,
+        "max_consec_loss": 9,
+        "avg_trade_return": -0.00755438264698137
+      },
+      "oos": {
+        "total_return": 0.004236377377158984,
+        "cagr": 0.002124389094246615,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 1,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 2.984648312685423,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.10060696896732832,
+        "exposure": 4.183266932270916,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.00423637737715965,
+        "fee_drag": 0.00040177490593285015
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_lookback=90, n_confirm=4",
+            "oos_pf": 0.3689501661044057,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=90, n_confirm=5",
+            "oos_pf": 0.3689501661044057,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=90, n_confirm=6",
+            "oos_pf": 0.17385926639636298,
+            "oos_n_trades": 3
+          },
+          {
+            "params": "n_lookback=120, n_confirm=4",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "n_lookback=120, n_confirm=5",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "n_lookback=120, n_confirm=6",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "n_lookback=150, n_confirm=4",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "n_lookback=150, n_confirm=5",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          },
+          {
+            "params": "n_lookback=150, n_confirm=6",
+            "oos_pf": "inf",
+            "oos_n_trades": 1
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "ichimoku_cloud",
+      "strategy_name": "Ichimoku cloud breakout",
+      "type": "state",
+      "params": "9-26-52",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 1.915317980767393,
+        "cagr": 0.04394200440055074,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 72,
+        "win_rate": 41.66666666666667,
+        "profit_factor": 2.0940024088910283,
+        "mdd": 34.21911583266844,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.4382544613157934,
+        "exposure": 69.66507177033493,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.01748765291774704
+      },
+      "oos": {
+        "total_return": 0.07900184831735046,
+        "cagr": 0.03890748578897596,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 6,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 1.642082599833939,
+        "mdd": 10.974147552007752,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.4007936631573626,
+        "exposure": 79.6812749003984,
+        "max_consec_loss": 3,
+        "avg_trade_return": 0.015374519708844328,
+        "fee_drag": 0.002592714483404812
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "heikin_ashi_trend",
+      "strategy_name": "Heikin-Ashi colour",
+      "type": "state",
+      "params": "conf2",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": -0.3624039194242281,
+        "cagr": -0.01792553736859437,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 636,
+        "win_rate": 43.86792452830189,
+        "profit_factor": 0.9215399035732497,
+        "mdd": 62.26936489511126,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": -0.12126196981289764,
+        "exposure": 44.54545454545455,
+        "max_consec_loss": 11,
+        "avg_trade_return": -0.0005367726520835419
+      },
+      "oos": {
+        "total_return": 0.0355678737020948,
+        "cagr": 0.017699405093282605,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 53,
+        "win_rate": 43.39622641509434,
+        "profit_factor": 1.15315046256227,
+        "mdd": 8.762066444672612,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.25860869740522247,
+        "exposure": 45.61752988047809,
+        "max_consec_loss": 5,
+        "avg_trade_return": 0.000834673093137666,
+        "fee_drag": 0.022188405290883617
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_confirm=2",
+            "oos_pf": 1.15315046256227,
+            "oos_n_trades": 53
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 1,
+        "n_total": 1,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "supertrend_ema200",
+      "strategy_name": "Supertrend + EMA200 filter",
+      "type": "state",
+      "params": "st10.3-ema200",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.5150969129308676,
+        "cagr": 0.016838896323570607,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 92,
+        "win_rate": 42.391304347826086,
+        "profit_factor": 1.350270211411993,
+        "mdd": 25.48194983457237,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.2331730954918054,
+        "exposure": 52.64752791068581,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.005662296692493626
+      },
+      "oos": {
+        "total_return": 0.10324879595113279,
+        "cagr": 0.05056212127485171,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 9,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 1.8786326822550508,
+        "mdd": 7.57093085263233,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.6217190970966326,
+        "exposure": 53.78486055776892,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.012306198330490169,
+        "fee_drag": 0.0039788533573579254
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_ema=150",
+            "oos_pf": 1.8786326822550508,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_ema=200",
+            "oos_pf": 1.8786326822550508,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_ema=250",
+            "oos_pf": 1.844900575295356,
+            "oos_n_trades": 9
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "ema_9_21",
+      "strategy_name": "EMA 9/21 crossover",
+      "type": "state",
+      "params": "9-21",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 2.0180167730803746,
+        "cagr": 0.04539562616701587,
+        "bh_return": 4.371418203617642,
+        "n_trades": 134,
+        "win_rate": 37.3134328358209,
+        "profit_factor": 1.5618726066183222,
+        "mdd": 45.38015077189114,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.3641697669492002,
+        "exposure": 63.44497607655503,
+        "max_consec_loss": 7,
+        "avg_trade_return": 0.01057150752671804
+      },
+      "oos": {
+        "total_return": 0.22510688072163565,
+        "cagr": 0.10729320516692953,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 13,
+        "win_rate": 23.076923076923077,
+        "profit_factor": 2.252288694753683,
+        "mdd": 12.633259706385036,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.7932488301272613,
+        "exposure": 64.9402390438247,
+        "max_consec_loss": 3,
+        "avg_trade_return": 0.019361143956476094,
+        "fee_drag": 0.006387148057495962
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_fast=7, n_slow=16",
+            "oos_pf": 2.232756904172951,
+            "oos_n_trades": 15
+          },
+          {
+            "params": "n_fast=7, n_slow=21",
+            "oos_pf": 2.5112935800645264,
+            "oos_n_trades": 13
+          },
+          {
+            "params": "n_fast=7, n_slow=26",
+            "oos_pf": 2.004806537885249,
+            "oos_n_trades": 13
+          },
+          {
+            "params": "n_fast=9, n_slow=16",
+            "oos_pf": 2.121355845717306,
+            "oos_n_trades": 12
+          },
+          {
+            "params": "n_fast=9, n_slow=21",
+            "oos_pf": 2.252288694753683,
+            "oos_n_trades": 13
+          },
+          {
+            "params": "n_fast=9, n_slow=26",
+            "oos_pf": 2.7201035290091813,
+            "oos_n_trades": 9
+          },
+          {
+            "params": "n_fast=11, n_slow=16",
+            "oos_pf": 2.353135140009532,
+            "oos_n_trades": 11
+          },
+          {
+            "params": "n_fast=11, n_slow=21",
+            "oos_pf": 4.005374310286099,
+            "oos_n_trades": 10
+          },
+          {
+            "params": "n_fast=11, n_slow=26",
+            "oos_pf": 2.5889551040622245,
+            "oos_n_trades": 8
+          }
+        ],
+        "share_pf_ge_1": 0.7777777777777778,
+        "n_pass": 7,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "ema200_macd",
+      "strategy_name": "EMA200 trend + MACD cross",
+      "type": "state",
+      "params": "ema200-macd12.26.9",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 1.6365378226933696,
+        "cagr": 0.03973326976503477,
+        "bh_return": 4.371418203617642,
+        "n_trades": 210,
+        "win_rate": 44.761904761904766,
+        "profit_factor": 1.4994673894345456,
+        "mdd": 25.318233217782105,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.4370520994327251,
+        "exposure": 38.963317384370015,
+        "max_consec_loss": 7,
+        "avg_trade_return": 0.005241027284921109
+      },
+      "oos": {
+        "total_return": 0.03811014684766856,
+        "cagr": 0.01895281968947038,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 19,
+        "win_rate": 26.31578947368421,
+        "profit_factor": 1.2427858669207137,
+        "mdd": 15.253202460836368,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.23159017491421682,
+        "exposure": 40.23904382470119,
+        "max_consec_loss": 6,
+        "avg_trade_return": 0.0032035695583381677,
+        "fee_drag": 0.007919693938514882
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_ema=150",
+            "oos_pf": 1.1280735580185488,
+            "oos_n_trades": 18
+          },
+          {
+            "params": "n_ema=200",
+            "oos_pf": 1.2427858669207137,
+            "oos_n_trades": 19
+          },
+          {
+            "params": "n_ema=250",
+            "oos_pf": 1.077998065478946,
+            "oos_n_trades": 20
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "rsi_uptrend",
+      "strategy_name": "RSI dip in uptrend",
+      "type": "state",
+      "params": "rsi14-sma200",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 0.5317421498894519,
+        "cagr": 0.01728553393939425,
+        "bh_return": 4.371418203617642,
+        "n_trades": 10,
+        "win_rate": 80.0,
+        "profit_factor": 6.344357633201729,
+        "mdd": 13.65237673100702,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.42929096433850533,
+        "exposure": 4.609250398724083,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.045215001405712454
+      },
+      "oos": {
+        "total_return": 0.0,
+        "cagr": 0.0,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": null,
+        "mdd": 0.0,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.0,
+        "exposure": 0.0,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.0,
+        "fee_drag": 0.0
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_sma=150",
+            "oos_pf": null,
+            "oos_n_trades": 0
+          },
+          {
+            "params": "n_sma=200",
+            "oos_pf": null,
+            "oos_n_trades": 0
+          },
+          {
+            "params": "n_sma=250",
+            "oos_pf": null,
+            "oos_n_trades": 0
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "bb_squeeze",
+      "strategy_name": "Bollinger squeeze breakout",
+      "type": "state",
+      "params": "bb20.2-look120-conf5",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": -0.24227266033928752,
+        "cagr": -0.011088428807722539,
+        "bh_return": 4.371418203617642,
+        "n_trades": 29,
+        "win_rate": 37.93103448275862,
+        "profit_factor": 0.509123268602537,
+        "mdd": 31.625313830279623,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": -0.19464848954466693,
+        "exposure": 5.996810207336523,
+        "max_consec_loss": 5,
+        "avg_trade_return": -0.008905827996737241
+      },
+      "oos": {
+        "total_return": -0.041769414911337566,
+        "cagr": -0.021190666261868052,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 2,
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "mdd": 5.430547456430523,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": -0.7091923636381166,
+        "exposure": 4.780876494023905,
+        "max_consec_loss": 2,
+        "avg_trade_return": -0.021060416147897387,
+        "fee_drag": 0.0007668911938732981
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_lookback=90, n_confirm=4",
+            "oos_pf": 0.0,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=90, n_confirm=5",
+            "oos_pf": 0.0,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=90, n_confirm=6",
+            "oos_pf": 0.0,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=120, n_confirm=4",
+            "oos_pf": 0.0,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=120, n_confirm=5",
+            "oos_pf": 0.0,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=120, n_confirm=6",
+            "oos_pf": 0.0,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=150, n_confirm=4",
+            "oos_pf": 0.0,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=150, n_confirm=5",
+            "oos_pf": 0.0,
+            "oos_n_trades": 2
+          },
+          {
+            "params": "n_lookback=150, n_confirm=6",
+            "oos_pf": 0.0,
+            "oos_n_trades": 2
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 9,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "ichimoku_cloud",
+      "strategy_name": "Ichimoku cloud breakout",
+      "type": "state",
+      "params": "9-26-52",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 1.8828064304096697,
+        "cagr": 0.04347157311284677,
+        "bh_return": 4.371418203617642,
+        "n_trades": 77,
+        "win_rate": 38.961038961038966,
+        "profit_factor": 1.7738149374216021,
+        "mdd": 48.418850913280934,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.35448346719169505,
+        "exposure": 67.16108452950557,
+        "max_consec_loss": 8,
+        "avg_trade_return": 0.018595444459869995
+      },
+      "oos": {
+        "total_return": 0.0952378157457694,
+        "cagr": 0.04672577195864647,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 8,
+        "win_rate": 37.5,
+        "profit_factor": 1.7547627382534898,
+        "mdd": 15.10746484761678,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.3722838474757675,
+        "exposure": 74.7011952191235,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.013458206468077646,
+        "fee_drag": 0.003510374661128912
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [],
+        "share_pf_ge_1": null,
+        "n_pass": null,
+        "n_total": 0,
+        "note": "diagnostic; verdict uses registered params only; this variant has no tunable numeric parameter to vary"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "heikin_ashi_trend",
+      "strategy_name": "Heikin-Ashi colour",
+      "type": "state",
+      "params": "conf2",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": -0.059186022852426245,
+        "cagr": -0.0024490664681261487,
+        "bh_return": 4.371418203617642,
+        "n_trades": 616,
+        "win_rate": 44.642857142857146,
+        "profit_factor": 1.0270816831817635,
+        "mdd": 70.7317803569311,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.05785772965001516,
+        "exposure": 44.30622009569378,
+        "max_consec_loss": 11,
+        "avg_trade_return": 0.0002548306966049394
+      },
+      "oos": {
+        "total_return": 0.01594127416735769,
+        "cagr": 0.007970877948109578,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 55,
+        "win_rate": 43.63636363636363,
+        "profit_factor": 1.076411907263933,
+        "mdd": 12.139813393293764,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.12610367067353814,
+        "exposure": 46.613545816733065,
+        "max_consec_loss": 5,
+        "avg_trade_return": 0.0006821779496616109,
+        "fee_drag": 0.022598379041837147
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_confirm=2",
+            "oos_pf": 1.076411907263933,
+            "oos_n_trades": 55
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 1,
+        "n_total": 1,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "supertrend_ema200",
+      "strategy_name": "Supertrend + EMA200 filter",
+      "type": "state",
+      "params": "st10.3-ema200",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "TOO FEW TRADES",
+      "is": {
+        "total_return": 1.967061406642705,
+        "cagr": 0.044680429194080995,
+        "bh_return": 4.371418203617642,
+        "n_trades": 87,
+        "win_rate": 49.42528735632184,
+        "profit_factor": 1.8013852291464165,
+        "mdd": 32.953064373371674,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.4187312100955627,
+        "exposure": 51.86602870813397,
+        "max_consec_loss": 5,
+        "avg_trade_return": 0.01482007607123853
+      },
+      "oos": {
+        "total_return": 0.23343083670529818,
+        "cagr": 0.11106356115557747,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 8,
+        "win_rate": 50.0,
+        "profit_factor": 2.6893792215752774,
+        "mdd": 11.96935434317179,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.9498692989523448,
+        "exposure": 50.199203187250994,
+        "max_consec_loss": 2,
+        "avg_trade_return": 0.029969605950547318,
+        "fee_drag": 0.0039533006377057145
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "n_ema=150",
+            "oos_pf": 2.6893792215752774,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_ema=200",
+            "oos_pf": 2.6893792215752774,
+            "oos_n_trades": 8
+          },
+          {
+            "params": "n_ema=250",
+            "oos_pf": 2.656980091021611,
+            "oos_n_trades": 8
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "popular_combos",
+      "edition": "stocks"
+    }
+  ],
+  "bot_templates": [
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "type": "lotsim",
+      "params": "range10-grid20",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": -0.16397637478065763,
+        "cagr": -0.007172368377032501,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 1456,
+        "win_rate": 82.6923076923077,
+        "profit_factor": 0.7891154310170135,
+        "mdd": 24.63769119275131,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": -0.19240973633266747,
+        "exposure": 31.96172248803828,
+        "max_consec_loss": 10,
+        "avg_trade_return": -0.0023188408184123595,
+        "max_deal_dd": null
+      },
+      "oos": {
+        "total_return": 0.001894585970792173,
+        "cagr": 0.0009506188101173763,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 75,
+        "win_rate": 86.66666666666667,
+        "profit_factor": 1.068000077132596,
+        "mdd": 3.6103445323224848,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.04578833843210536,
+        "exposure": 19.12350597609562,
+        "max_consec_loss": 10,
+        "avg_trade_return": 0.0005802934337110315,
+        "fee_drag": 0.00151008029334454,
+        "max_deal_dd": null
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "range_pct=7.5",
+            "oos_pf": 0.945027539643806,
+            "oos_n_trades": 164
+          },
+          {
+            "params": "range_pct=10.0",
+            "oos_pf": 1.068000077132596,
+            "oos_n_trades": 75
+          },
+          {
+            "params": "range_pct=12.5",
+            "oos_pf": 0.5895129497977699,
+            "oos_n_trades": 60
+          }
+        ],
+        "share_pf_ge_1": 0.3333333333333333,
+        "n_pass": 1,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "type": "lotsim",
+      "params": "range20-grid20",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 0.13259243845107926,
+        "cagr": 0.005016739355720556,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 438,
+        "win_rate": 89.04109589041096,
+        "profit_factor": 1.4325205289155356,
+        "mdd": 9.126475347305718,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.1705655364174942,
+        "exposure": 26.53907496012759,
+        "max_consec_loss": 10,
+        "avg_trade_return": 0.005969614093784109,
+        "max_deal_dd": null
+      },
+      "oos": {
+        "total_return": 0.03220452022104947,
+        "cagr": 0.016038816917773202,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 29,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 3.5021365607865063,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.4380007965115699,
+        "exposure": 27.689243027888445,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.022110341037376222,
+        "fee_drag": 0.0005988090859498918,
+        "max_deal_dd": null
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "range_pct=15.0",
+            "oos_pf": 0.571810940650491,
+            "oos_n_trades": 51
+          },
+          {
+            "params": "range_pct=20.0",
+            "oos_pf": "inf",
+            "oos_n_trades": 29
+          },
+          {
+            "params": "range_pct=25.0",
+            "oos_pf": 20.78490377107759,
+            "oos_n_trades": 23
+          }
+        ],
+        "share_pf_ge_1": 0.6666666666666666,
+        "n_pass": 2,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "type": "lotsim",
+      "params": "range30-grid20",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 0.19829857999515288,
+        "cagr": 0.0072972264914361595,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 235,
+        "win_rate": 91.48936170212765,
+        "profit_factor": 2.0855754507267545,
+        "mdd": 9.795780339017945,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.28938985259843375,
+        "exposure": 29.76076555023923,
+        "max_consec_loss": 10,
+        "avg_trade_return": 0.01628781094534023,
+        "max_deal_dd": null
+      },
+      "oos": {
+        "total_return": 0.017544697997753822,
+        "cagr": 0.008769155585733213,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 10,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 2.6442884214913365,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.34689176474380606,
+        "exposure": 25.697211155378486,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.03508939599550822,
+        "fee_drag": 0.0002070592910572433,
+        "max_deal_dd": null
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "range_pct=22.5",
+            "oos_pf": 87.82004085577577,
+            "oos_n_trades": 28
+          },
+          {
+            "params": "range_pct=30.0",
+            "oos_pf": "inf",
+            "oos_n_trades": 10
+          },
+          {
+            "params": "range_pct=37.5",
+            "oos_pf": "inf",
+            "oos_n_trades": 7
+          }
+        ],
+        "share_pf_ge_1": 0.6666666666666666,
+        "n_pass": 2,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dca_bot",
+      "strategy_name": "DCA bot (3Commas-style safety orders)",
+      "type": "lotsim",
+      "params": "sostep1.5",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": 1.643387305520979,
+        "cagr": 0.03984169686476213,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 229,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 42.92478100397988,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.35024106819226075,
+        "exposure": 96.34768740031899,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.014767888109294863,
+        "max_deal_dd": 0.5348946730598171
+      },
+      "oos": {
+        "total_return": 0.17051107361434026,
+        "cagr": 0.08224096686022331,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 42,
+        "win_rate": 97.61904761904762,
+        "profit_factor": 116.17490290899752,
+        "mdd": 13.362603264881,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.7644547750866821,
+        "exposure": 91.63346613545816,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.014320354753805472,
+        "fee_drag": 0.008683759051444806,
+        "max_deal_dd": 0.18822507847153588
+      },
+      "suspicious": true,
+      "robustness": {
+        "grid": [
+          {
+            "params": "so_step_pct=1.125",
+            "oos_pf": 14.256053741022937,
+            "oos_n_trades": 40
+          },
+          {
+            "params": "so_step_pct=1.5",
+            "oos_pf": 116.17490290899752,
+            "oos_n_trades": 42
+          },
+          {
+            "params": "so_step_pct=1.875",
+            "oos_pf": 37.61187573366431,
+            "oos_n_trades": 36
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dca_bot",
+      "strategy_name": "DCA bot (3Commas-style safety orders)",
+      "type": "lotsim",
+      "params": "sostep2.5",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": 1.2187156125929661,
+        "cagr": 0.03254813148732749,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 255,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 40.40990893299501,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.30625399635989975,
+        "exposure": 95.93301435406698,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.01474351533535934,
+        "max_deal_dd": 0.5039846744591604
+      },
+      "oos": {
+        "total_return": 0.1364457759400859,
+        "cagr": 0.06631376170899861,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 44,
+        "win_rate": 97.72727272727273,
+        "profit_factor": 46.20887590135932,
+        "mdd": 11.877680807396828,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.6759045653204384,
+        "exposure": 91.23505976095618,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.014147762404721096,
+        "fee_drag": 0.00035131709430391567,
+        "max_deal_dd": 0.17143256400618753
+      },
+      "suspicious": true,
+      "robustness": {
+        "grid": [
+          {
+            "params": "so_step_pct=1.875",
+            "oos_pf": 37.61187573366431,
+            "oos_n_trades": 36
+          },
+          {
+            "params": "so_step_pct=2.5",
+            "oos_pf": 46.20887590135932,
+            "oos_n_trades": 44
+          },
+          {
+            "params": "so_step_pct=3.125",
+            "oos_pf": 37.611875733664604,
+            "oos_n_trades": 36
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dca_bot_sl",
+      "strategy_name": "DCA bot with stop-loss (3Commas-style)",
+      "type": "lotsim",
+      "params": "sostep2.5-sl15",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": 1.0658192725971762,
+        "cagr": 0.029589246005277126,
+        "bh_return": 3.0719626135474574,
+        "n_trades": 649,
+        "win_rate": 98.61325115562404,
+        "profit_factor": 6.996841661314656,
+        "mdd": 35.40947943233943,
+        "bh_mdd": 56.473669178171626,
+        "sharpe": 0.37920445334189057,
+        "exposure": 89.64912280701755,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.012488307258114945,
+        "max_deal_dd": 0.20224107540737682
+      },
+      "oos": {
+        "total_return": 0.013233384577292728,
+        "cagr": 0.006621307113888086,
+        "bh_return": 0.2017053934746631,
+        "n_trades": 55,
+        "win_rate": 96.36363636363636,
+        "profit_factor": 4.7837233804635995,
+        "mdd": 12.201312499999995,
+        "bh_mdd": 18.9989041295049,
+        "sharpe": 0.12731765760680405,
+        "exposure": 89.04382470119522,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.011278209923776882,
+        "fee_drag": 0.002964454097502678,
+        "max_deal_dd": 0.17143256400618753
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "so_step_pct=1.875",
+            "oos_pf": 4.151910858515576,
+            "oos_n_trades": 48
+          },
+          {
+            "params": "so_step_pct=2.5",
+            "oos_pf": 4.7837233804635995,
+            "oos_n_trades": 55
+          },
+          {
+            "params": "so_step_pct=3.125",
+            "oos_pf": 3.9713929951018563,
+            "oos_n_trades": 46
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "type": "lotsim",
+      "params": "range10-grid20",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "DEAD",
+      "is": {
+        "total_return": -0.4943099913425434,
+        "cagr": -0.027031674914488435,
+        "bh_return": 4.371418203617642,
+        "n_trades": 2461,
+        "win_rate": 79.19544900446974,
+        "profit_factor": 0.6158670407751236,
+        "mdd": 50.87070250354731,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": -0.526598650835076,
+        "exposure": 34.41786283891547,
+        "max_consec_loss": 18,
+        "avg_trade_return": -0.005378377443101849,
+        "max_deal_dd": null
+      },
+      "oos": {
+        "total_return": -0.044963653963913996,
+        "cagr": -0.0228299466719718,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 154,
+        "win_rate": 79.22077922077922,
+        "profit_factor": 0.5855946492671833,
+        "mdd": 5.416811026018465,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": -0.5024093729505134,
+        "exposure": 36.254980079681275,
+        "max_consec_loss": 10,
+        "avg_trade_return": -0.00587016096330813,
+        "fee_drag": 0.002966470761909923,
+        "max_deal_dd": null
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "range_pct=7.5",
+            "oos_pf": 0.4773643658091348,
+            "oos_n_trades": 167
+          },
+          {
+            "params": "range_pct=10.0",
+            "oos_pf": 0.5855946492671833,
+            "oos_n_trades": 154
+          },
+          {
+            "params": "range_pct=12.5",
+            "oos_pf": 0.7008523218166902,
+            "oos_n_trades": 114
+          }
+        ],
+        "share_pf_ge_1": 0.0,
+        "n_pass": 0,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "type": "lotsim",
+      "params": "range20-grid20",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "DEAD",
+      "is": {
+        "total_return": -0.05299848856239753,
+        "cagr": -0.0021862122710822884,
+        "bh_return": 4.371418203617642,
+        "n_trades": 808,
+        "win_rate": 84.15841584158416,
+        "profit_factor": 0.9545721737725859,
+        "mdd": 25.8162701571374,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": -0.026087964914020146,
+        "exposure": 28.835725677830943,
+        "max_consec_loss": 10,
+        "avg_trade_return": -0.00089204490435053,
+        "max_deal_dd": null
+      },
+      "oos": {
+        "total_return": -0.015367463716507435,
+        "cagr": -0.007744092450315487,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 61,
+        "win_rate": 77.04918032786885,
+        "profit_factor": 0.7806001509905558,
+        "mdd": 4.934416001097475,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": -0.18333217666662086,
+        "exposure": 45.0199203187251,
+        "max_consec_loss": 9,
+        "avg_trade_return": -0.004771329087337891,
+        "fee_drag": 0.0012024045209438894,
+        "max_deal_dd": null
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "range_pct=15.0",
+            "oos_pf": 0.2742872725301785,
+            "oos_n_trades": 59
+          },
+          {
+            "params": "range_pct=20.0",
+            "oos_pf": 0.7806001509905558,
+            "oos_n_trades": 61
+          },
+          {
+            "params": "range_pct=25.0",
+            "oos_pf": "inf",
+            "oos_n_trades": 27
+          }
+        ],
+        "share_pf_ge_1": 0.3333333333333333,
+        "n_pass": 1,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "type": "lotsim",
+      "params": "range30-grid20",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "FADING",
+      "is": {
+        "total_return": 0.26711749304866705,
+        "cagr": 0.00956050762784244,
+        "bh_return": 4.371418203617642,
+        "n_trades": 447,
+        "win_rate": 88.81431767337807,
+        "profit_factor": 1.5751701536456664,
+        "mdd": 17.820499620429043,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.22782200568007746,
+        "exposure": 29.840510366826155,
+        "max_consec_loss": 10,
+        "avg_trade_return": 0.011321523132562256,
+        "max_deal_dd": null
+      },
+      "oos": {
+        "total_return": 0.03824844040267816,
+        "cagr": 0.01902095857067443,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 24,
+        "win_rate": 95.83333333333334,
+        "profit_factor": 31.480402617965364,
+        "mdd": 3.042498706132757,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.6270217721256242,
+        "exposure": 22.111553784860558,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.031614619554845576,
+        "fee_drag": 0.00050384759099531,
+        "max_deal_dd": null
+      },
+      "suspicious": true,
+      "robustness": {
+        "grid": [
+          {
+            "params": "range_pct=22.5",
+            "oos_pf": "inf",
+            "oos_n_trades": 30
+          },
+          {
+            "params": "range_pct=30.0",
+            "oos_pf": 31.480402617965364,
+            "oos_n_trades": 24
+          },
+          {
+            "params": "range_pct=37.5",
+            "oos_pf": 7.241410258721586,
+            "oos_n_trades": 21
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dca_bot",
+      "strategy_name": "DCA bot (3Commas-style safety orders)",
+      "type": "lotsim",
+      "params": "sostep1.5",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": 3.855280048428625,
+        "cagr": 0.06556489505135521,
+        "bh_return": 4.371418203617642,
+        "n_trades": 354,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 64.99143044111699,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.46126702187739443,
+        "exposure": 94.35406698564593,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.01477011373162762,
+        "max_deal_dd": 0.8023287905102499
+      },
+      "oos": {
+        "total_return": 0.1810704083559349,
+        "cagr": 0.08713097465951192,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 63,
+        "win_rate": 98.4126984126984,
+        "profit_factor": 8.683329872236198,
+        "mdd": 16.320056858824206,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.6217071706411702,
+        "exposure": 87.45019920318725,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.012885105933632495,
+        "fee_drag": 9.054020711918298e-05,
+        "max_deal_dd": 0.22648632844133829
+      },
+      "suspicious": true,
+      "robustness": {
+        "grid": [
+          {
+            "params": "so_step_pct=1.125",
+            "oos_pf": 7.239239380546053,
+            "oos_n_trades": 56
+          },
+          {
+            "params": "so_step_pct=1.5",
+            "oos_pf": 8.683329872236198,
+            "oos_n_trades": 63
+          },
+          {
+            "params": "so_step_pct=1.875",
+            "oos_pf": 9.585796964370637,
+            "oos_n_trades": 65
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dca_bot",
+      "strategy_name": "DCA bot (3Commas-style safety orders)",
+      "type": "lotsim",
+      "params": "sostep2.5",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": 1.4886346343145882,
+        "cagr": 0.03732352617895285,
+        "bh_return": 4.371418203617642,
+        "n_trades": 295,
+        "win_rate": 100.0,
+        "profit_factor": "inf",
+        "mdd": 66.72359296908508,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.30201693476319996,
+        "exposure": 95.2950558213716,
+        "max_consec_loss": 0,
+        "avg_trade_return": 0.014764736477953152,
+        "max_deal_dd": 0.8238872220890391
+      },
+      "oos": {
+        "total_return": 0.10249926175768498,
+        "cagr": 0.05020376910548974,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 64,
+        "win_rate": 98.4375,
+        "profit_factor": 10.696418140030257,
+        "mdd": 15.379839937040419,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": 0.41176129083874696,
+        "exposure": 87.25099601593625,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.013204051598748167,
+        "fee_drag": 0.002936000234472713,
+        "max_deal_dd": 0.21592684995399855
+      },
+      "suspicious": true,
+      "robustness": {
+        "grid": [
+          {
+            "params": "so_step_pct=1.875",
+            "oos_pf": 9.585796964370637,
+            "oos_n_trades": 65
+          },
+          {
+            "params": "so_step_pct=2.5",
+            "oos_pf": 10.696418140030257,
+            "oos_n_trades": 64
+          },
+          {
+            "params": "so_step_pct=3.125",
+            "oos_pf": 10.816098644714808,
+            "oos_n_trades": 56
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    },
+    {
+      "strategy_id": "dca_bot_sl",
+      "strategy_name": "DCA bot with stop-loss (3Commas-style)",
+      "type": "lotsim",
+      "params": "sostep2.5-sl15",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "as_of": "2026-12-04",
+      "verdict": "ALIVE",
+      "is": {
+        "total_return": 10.592658252087833,
+        "cagr": 0.10349658305986242,
+        "bh_return": 4.371418203617642,
+        "n_trades": 1270,
+        "win_rate": 99.13385826771653,
+        "profit_factor": 11.272016115672603,
+        "mdd": 29.36549229794342,
+        "bh_mdd": 82.96390703529309,
+        "sharpe": 0.9890169969656029,
+        "exposure": 79.74481658692186,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.013360657685823707,
+        "max_deal_dd": 0.21707955302792362
+      },
+      "oos": {
+        "total_return": -0.053308691393270324,
+        "cagr": -0.027125542384217383,
+        "bh_return": 0.25720374440645677,
+        "n_trades": 81,
+        "win_rate": 96.29629629629629,
+        "profit_factor": 3.718961954026555,
+        "mdd": 12.51941251541232,
+        "bh_mdd": 22.88330692157109,
+        "sharpe": -0.2153530128481538,
+        "exposure": 83.86454183266933,
+        "max_consec_loss": 1,
+        "avg_trade_return": 0.01041752743361164,
+        "fee_drag": 0.0030150419261856243,
+        "max_deal_dd": 0.1764104555432057
+      },
+      "suspicious": false,
+      "robustness": {
+        "grid": [
+          {
+            "params": "so_step_pct=1.875",
+            "oos_pf": 3.8192877319088354,
+            "oos_n_trades": 82
+          },
+          {
+            "params": "so_step_pct=2.5",
+            "oos_pf": 3.718961954026555,
+            "oos_n_trades": 81
+          },
+          {
+            "params": "so_step_pct=3.125",
+            "oos_pf": 4.266858079244882,
+            "oos_n_trades": 67
+          }
+        ],
+        "share_pf_ge_1": 1.0,
+        "n_pass": 3,
+        "n_total": 3,
+        "note": "diagnostic; verdict uses registered params only"
+      },
+      "group": "bot_templates",
+      "edition": "stocks"
+    }
+  ],
+  "bot_tally": {
+    "ALIVE": 6,
+    "FADING": 4,
+    "DEAD": 2,
+    "TOO FEW TRADES": 0
+  },
+  "suspicious": [
+    {
+      "strategy_id": "dca_bot",
+      "params": "sostep1.5",
+      "asset": "SPY",
+      "tf": "1d",
+      "oos_pf": 116.17490290899752,
+      "oos_sharpe": 0.7644547750866821
+    },
+    {
+      "strategy_id": "dca_bot",
+      "params": "sostep2.5",
+      "asset": "SPY",
+      "tf": "1d",
+      "oos_pf": 46.20887590135932,
+      "oos_sharpe": 0.6759045653204384
+    },
+    {
+      "strategy_id": "rsi_mr",
+      "params": "exit50",
+      "asset": "QQQ",
+      "tf": "1d",
+      "oos_pf": 6.0054896438124485,
+      "oos_sharpe": 0.2614063345986319
+    },
+    {
+      "strategy_id": "rsi_mr",
+      "params": "exit70",
+      "asset": "QQQ",
+      "tf": "1d",
+      "oos_pf": 34.349156413166924,
+      "oos_sharpe": 0.7152970548528549
+    },
+    {
+      "strategy_id": "grid_bot",
+      "params": "range30-grid20",
+      "asset": "QQQ",
+      "tf": "1d",
+      "oos_pf": 31.480402617965364,
+      "oos_sharpe": 0.6270217721256242
+    },
+    {
+      "strategy_id": "dca_bot",
+      "params": "sostep1.5",
+      "asset": "QQQ",
+      "tf": "1d",
+      "oos_pf": 8.683329872236198,
+      "oos_sharpe": 0.6217071706411702
+    },
+    {
+      "strategy_id": "dca_bot",
+      "params": "sostep2.5",
+      "asset": "QQQ",
+      "tf": "1d",
+      "oos_pf": 10.696418140030257,
+      "oos_sharpe": 0.41176129083874696
+    }
+  ],
+  "legal_disclaimer": "Educational / informational content only. This is not investment advice, and nothing here is a recommendation to buy or sell any asset. Past backtested performance, especially net-of-cost historical simulation, does not guarantee future results.",
+  "repo_url": "https://github.com/getjogak-sketch/deadoralive",
+  "signup_url": "https://buttondown.com/jogak"
+}

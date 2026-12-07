@@ -1,0 +1,252 @@
+{
+  "edition": "stocks",
+  "as_of": "2026-12-04",
+  "tally": {
+    "ALIVE": 4,
+    "FADING": 14,
+    "DEAD": 3,
+    "TOO FEW TRADES": 23
+  },
+  "first_week": false,
+  "prev_as_of": "2026-11-27",
+  "flips": [
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "params": "range20-grid20",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "from": "ALIVE",
+      "to": "DEAD"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "params": "range10-grid20",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "from": "ALIVE",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "heikin_ashi_trend",
+      "strategy_name": "Heikin-Ashi colour",
+      "params": "conf2",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "from": "ALIVE",
+      "to": "FADING"
+    },
+    {
+      "strategy_id": "vol_breakout",
+      "strategy_name": "Larry Williams volatility breakout",
+      "params": "k0.5",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "from": "ALIVE",
+      "to": "FADING"
+    }
+  ],
+  "biggest_fee_drag": {
+    "strategy_id": "vol_breakout",
+    "strategy_name": "Larry Williams volatility breakout",
+    "type": "onebar",
+    "params": "k0.5",
+    "asset": "SPY",
+    "timeframe": "1d",
+    "as_of": "2026-12-04",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": -0.6634637614320036,
+      "cagr": -0.04282630855839209,
+      "bh_return": 3.0719626135474574,
+      "n_trades": 2647,
+      "win_rate": 50.85001888930864,
+      "profit_factor": 0.8993151567049508,
+      "mdd": 77.48485978471513,
+      "bh_mdd": 56.473669178171626,
+      "sharpe": -0.3251208993314629,
+      "exposure": 69.40988835725678,
+      "max_consec_loss": 9,
+      "avg_trade_return": -0.0003569541909668937
+    },
+    "oos": {
+      "total_return": 0.21139182861658257,
+      "cagr": 0.10105300255775629,
+      "bh_return": 0.2017053934746631,
+      "n_trades": 215,
+      "win_rate": 57.674418604651166,
+      "profit_factor": 1.4140118134595128,
+      "mdd": 6.132974595294726,
+      "bh_mdd": 18.9989041295049,
+      "sharpe": 0.9932428965173699,
+      "exposure": 71.51394422310757,
+      "max_consec_loss": 4,
+      "avg_trade_return": 0.000925091218932921,
+      "fee_drag": 0.10879065378068509
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "k=0.4",
+          "oos_pf": 1.2621092327951644,
+          "oos_n_trades": 257
+        },
+        {
+          "params": "k=0.5",
+          "oos_pf": 1.4140118134595128,
+          "oos_n_trades": 215
+        },
+        {
+          "params": "k=0.6",
+          "oos_pf": 1.363134991943253,
+          "oos_n_trades": 171
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "edition": "stocks"
+  },
+  "best_pf": {
+    "strategy_id": "dca_bot",
+    "strategy_name": "DCA bot (3Commas-style safety orders)",
+    "type": "lotsim",
+    "params": "sostep1.5",
+    "asset": "SPY",
+    "timeframe": "1d",
+    "as_of": "2026-12-04",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": 1.643387305520979,
+      "cagr": 0.03984169686476213,
+      "bh_return": 3.0719626135474574,
+      "n_trades": 229,
+      "win_rate": 100.0,
+      "profit_factor": "inf",
+      "mdd": 42.92478100397988,
+      "bh_mdd": 56.473669178171626,
+      "sharpe": 0.35024106819226075,
+      "exposure": 96.34768740031899,
+      "max_consec_loss": 0,
+      "avg_trade_return": 0.014767888109294863,
+      "max_deal_dd": 0.5348946730598171
+    },
+    "oos": {
+      "total_return": 0.17051107361434026,
+      "cagr": 0.08224096686022331,
+      "bh_return": 0.2017053934746631,
+      "n_trades": 42,
+      "win_rate": 97.61904761904762,
+      "profit_factor": 116.17490290899752,
+      "mdd": 13.362603264881,
+      "bh_mdd": 18.9989041295049,
+      "sharpe": 0.7644547750866821,
+      "exposure": 91.63346613545816,
+      "max_consec_loss": 1,
+      "avg_trade_return": 0.014320354753805472,
+      "fee_drag": 0.008683759051444806,
+      "max_deal_dd": 0.18822507847153588
+    },
+    "suspicious": true,
+    "robustness": {
+      "grid": [
+        {
+          "params": "so_step_pct=1.125",
+          "oos_pf": 14.256053741022937,
+          "oos_n_trades": 40
+        },
+        {
+          "params": "so_step_pct=1.5",
+          "oos_pf": 116.17490290899752,
+          "oos_n_trades": 42
+        },
+        {
+          "params": "so_step_pct=1.875",
+          "oos_pf": 37.61187573366431,
+          "oos_n_trades": 36
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "stocks"
+  },
+  "worst_pf": {
+    "strategy_id": "grid_bot",
+    "strategy_name": "Grid bot (Pionex-style spot grid)",
+    "type": "lotsim",
+    "params": "range10-grid20",
+    "asset": "QQQ",
+    "timeframe": "1d",
+    "as_of": "2026-12-04",
+    "verdict": "DEAD",
+    "is": {
+      "total_return": -0.4943099913425434,
+      "cagr": -0.027031674914488435,
+      "bh_return": 4.371418203617642,
+      "n_trades": 2461,
+      "win_rate": 79.19544900446974,
+      "profit_factor": 0.6158670407751236,
+      "mdd": 50.87070250354731,
+      "bh_mdd": 82.96390703529309,
+      "sharpe": -0.526598650835076,
+      "exposure": 34.41786283891547,
+      "max_consec_loss": 18,
+      "avg_trade_return": -0.005378377443101849,
+      "max_deal_dd": null
+    },
+    "oos": {
+      "total_return": -0.044963653963913996,
+      "cagr": -0.0228299466719718,
+      "bh_return": 0.25720374440645677,
+      "n_trades": 154,
+      "win_rate": 79.22077922077922,
+      "profit_factor": 0.5855946492671833,
+      "mdd": 5.416811026018465,
+      "bh_mdd": 22.88330692157109,
+      "sharpe": -0.5024093729505134,
+      "exposure": 36.254980079681275,
+      "max_consec_loss": 10,
+      "avg_trade_return": -0.00587016096330813,
+      "fee_drag": 0.002966470761909923,
+      "max_deal_dd": null
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "range_pct=7.5",
+          "oos_pf": 0.4773643658091348,
+          "oos_n_trades": 167
+        },
+        {
+          "params": "range_pct=10.0",
+          "oos_pf": 0.5855946492671833,
+          "oos_n_trades": 154
+        },
+        {
+          "params": "range_pct=12.5",
+          "oos_pf": 0.7008523218166902,
+          "oos_n_trades": 114
+        }
+      ],
+      "share_pf_ge_1": 0.0,
+      "n_pass": 0,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "stocks"
+  },
+  "n_rows": 70,
+  "title": "Week of 2026-12-04: 4 alive / 14 fading / 3 dead \u2014 what changed",
+  "markdown": "# Week of 2026-12-04: 4 alive / 14 fading / 3 dead \u2014 what changed\n\n- This run covers 70 strategy/asset/timeframe rows: 4 ALIVE, 14 FADING, 3 DEAD, 23 with too few trades.\n- 4 verdict(s) changed since the 2026-11-27 run.\n- Among rows with at least 30 out-of-sample trades, the highest was 116.17 (DCA bot (3Commas-style safety orders) (sostep1.5) on SPY 1d); the lowest was 0.59 (Grid bot (Pionex-style spot grid) (range10-grid20) on QQQ 1d).\n\n## Verdict changes\n- Grid bot (Pionex-style spot grid) (range20-grid20) on QQQ 1d: ALIVE -> DEAD\n- Grid bot (Pionex-style spot grid) (range10-grid20) on SPY 1d: ALIVE -> FADING\n- Heikin-Ashi colour (conf2) on SPY 1d: ALIVE -> FADING\n- Larry Williams volatility breakout (k0.5) on QQQ 1d: ALIVE -> FADING\n\nBiggest fee drag: 10.9% on Larry Williams volatility breakout (k0.5) on SPY 1d.\n\nThis digest restates numbers already published on the site; it is not investment advice.",
+  "html_body": "<ul><li>This run covers 70 strategy/asset/timeframe rows: 4 ALIVE, 14 FADING, 3 DEAD, 23 with too few trades.</li><li>4 verdict(s) changed since the 2026-11-27 run.</li><li>Among rows with at least 30 out-of-sample trades, the highest was 116.17 (DCA bot (3Commas-style safety orders) (sostep1.5) on SPY 1d); the lowest was 0.59 (Grid bot (Pionex-style spot grid) (range10-grid20) on QQQ 1d).</li></ul><h2>Verdict changes</h2><ul><li>Grid bot (Pionex-style spot grid) (range20-grid20) on QQQ 1d: ALIVE &rarr; DEAD</li><li>Grid bot (Pionex-style spot grid) (range10-grid20) on SPY 1d: ALIVE &rarr; FADING</li><li>Heikin-Ashi colour (conf2) on SPY 1d: ALIVE &rarr; FADING</li><li>Larry Williams volatility breakout (k0.5) on QQQ 1d: ALIVE &rarr; FADING</li></ul><p><strong>Biggest fee drag:</strong> 10.9% on Larry Williams volatility breakout (k0.5) on SPY 1d.</p>"
+}
