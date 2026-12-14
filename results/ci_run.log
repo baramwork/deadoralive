@@ -39,106 +39,104 @@ mastodon: sent
 
 ALL TESTS PASSED (pandas-engine tests; run crosscheck_bt.py separately for §6.2)
 
-[run_weekly] BTCUSD 1d: as_of=2026-12-06, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] BTCUSD 4h: as_of=2026-12-07, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] ETHUSD 1d: as_of=2026-12-06, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] ETHUSD 4h: as_of=2026-12-07, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] BTCUSD 1d: as_of=2026-12-13, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] BTCUSD 4h: as_of=2026-12-14, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] ETHUSD 1d: as_of=2026-12-13, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] ETHUSD 4h: as_of=2026-12-14, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
 
 Wrote 96 rows to /home/runner/work/deadoralive/deadoralive/results/latest.json
-Wrote /home/runner/work/deadoralive/deadoralive/results/history/2026-12-07.json
+Wrote /home/runner/work/deadoralive/deadoralive/results/history/2026-12-14.json
 Wrote /home/runner/work/deadoralive/deadoralive/docs/latest.json
-Verdict tally: {'ALIVE': 5, 'FADING': 12, 'DEAD': 54, 'TOO FEW TRADES': 17}
+Verdict tally: {'ALIVE': 5, 'FADING': 11, 'DEAD': 55, 'TOO FEW TRADES': 17}
 
 SUSPICIOUS RESULTS (OOS PF > 5.0 or Sharpe > 4.0) — treat as a possible bug, per spec_v2 §6:
-  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'BTCUSD', 'tf': '1d', 'oos_pf': np.float64(6.611328823288557), 'oos_sharpe': np.float64(1.2109220650026828)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'BTCUSD', 'tf': '1d', 'oos_pf': np.float64(5.931449445181777), 'oos_sharpe': np.float64(0.37377273663750743)}
-  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'BTCUSD', 'tf': '1d', 'oos_pf': np.float64(11.09405590542473), 'oos_sharpe': np.float64(2.7347256142141)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'ETHUSD', 'tf': '1d', 'oos_pf': inf, 'oos_sharpe': np.float64(19.96609159936562)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'ETHUSD', 'tf': '1d', 'oos_pf': inf, 'oos_sharpe': np.float64(5.422994310674128)}
-  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'ETHUSD', 'tf': '1d', 'oos_pf': np.float64(17.24368578057661), 'oos_sharpe': np.float64(5.460877496114635)}
-  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'ETHUSD', 'tf': '4h', 'oos_pf': np.float64(6.14401120920838), 'oos_sharpe': np.float64(1.5396984660353266)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'BTCUSD', 'tf': '1d', 'oos_pf': np.float64(6.636038237888535), 'oos_sharpe': np.float64(1.1814096057684667)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'BTCUSD', 'tf': '1d', 'oos_pf': np.float64(6.000101556981144), 'oos_sharpe': np.float64(0.3824896394804058)}
+  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'BTCUSD', 'tf': '1d', 'oos_pf': np.float64(11.217666556181548), 'oos_sharpe': np.float64(2.7779866589093256)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'ETHUSD', 'tf': '1d', 'oos_pf': inf, 'oos_sharpe': np.float64(19.97608513811908)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'ETHUSD', 'tf': '1d', 'oos_pf': inf, 'oos_sharpe': np.float64(5.3902074377827205)}
+  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'ETHUSD', 'tf': '1d', 'oos_pf': np.float64(17.212783117887394), 'oos_sharpe': np.float64(5.42222448556421)}
+  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'ETHUSD', 'tf': '4h', 'oos_pf': np.float64(6.051557032859173), 'oos_sharpe': np.float64(1.506160951573023)}
 Wrote /home/runner/work/deadoralive/deadoralive/docs/index.html
 Wrote /home/runner/work/deadoralive/deadoralive/docs/methodology.html
 Wrote /home/runner/work/deadoralive/deadoralive/docs/api/v1/en/latest.json (spec_v3 §B)
-[run_weekly] [ko] KRW-BTC 1d: as_of=2026-12-06, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] [ko] KRW-BTC 4h: as_of=2026-12-07, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] [ko] KRW-ETH 1d: as_of=2026-12-06, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] [ko] KRW-ETH 4h: as_of=2026-12-07, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [ko] KRW-BTC 1d: as_of=2026-12-13, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [ko] KRW-BTC 4h: as_of=2026-12-14, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [ko] KRW-ETH 1d: as_of=2026-12-13, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [ko] KRW-ETH 4h: as_of=2026-12-14, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
 
 [ko] Wrote 96 rows to /home/runner/work/deadoralive/deadoralive/results/latest_ko.json
-Wrote /home/runner/work/deadoralive/deadoralive/results/history/ko_2026-12-07.json
+Wrote /home/runner/work/deadoralive/deadoralive/results/history/ko_2026-12-14.json
 Wrote /home/runner/work/deadoralive/deadoralive/docs/ko/latest.json
-[ko] Verdict tally: {'ALIVE': 4, 'FADING': 23, 'DEAD': 43, 'TOO FEW TRADES': 18}
+[ko] Verdict tally: {'ALIVE': 5, 'FADING': 23, 'DEAD': 42, 'TOO FEW TRADES': 18}
 
 [ko] SUSPICIOUS RESULTS (OOS PF > 5.0 or Sharpe > 4.0) — treat as a possible bug, per spec_v2 §6:
-  - {'strategy_id': 'ichimoku_cloud', 'params': '9-26-52', 'asset': 'KRW-BTC', 'tf': '1d', 'oos_pf': np.float64(5.512449060646016), 'oos_sharpe': np.float64(0.570079326577172)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'KRW-ETH', 'tf': '1d', 'oos_pf': inf, 'oos_sharpe': np.float64(7.463714674502554)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'KRW-ETH', 'tf': '1d', 'oos_pf': np.float64(7.289359569365394), 'oos_sharpe': np.float64(0.8631778459180037)}
-  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'KRW-ETH', 'tf': '1d', 'oos_pf': np.float64(23.269705004971655), 'oos_sharpe': np.float64(7.607745015272601)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'KRW-ETH', 'tf': '1d', 'oos_pf': inf, 'oos_sharpe': np.float64(7.466562021716475)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'KRW-ETH', 'tf': '1d', 'oos_pf': np.float64(7.2274710167095835), 'oos_sharpe': np.float64(0.8353719941973304)}
+  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'KRW-ETH', 'tf': '1d', 'oos_pf': np.float64(23.223351010937847), 'oos_sharpe': np.float64(7.567291410108138)}
 Wrote /home/runner/work/deadoralive/deadoralive/docs/ko/index.html
 Wrote /home/runner/work/deadoralive/deadoralive/docs/ko/methodology.html
 Wrote /home/runner/work/deadoralive/deadoralive/docs/api/v1/ko/latest.json (spec_v3 §B)
-[run_weekly] [stocks] SPY 1d: as_of=2026-12-04, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] [stocks] QQQ 1d: as_of=2026-12-04, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [stocks] SPY 1d: as_of=2026-12-11, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [stocks] QQQ 1d: as_of=2026-12-11, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
 
 [stocks] Wrote 48 rows to /home/runner/work/deadoralive/deadoralive/results/latest_stocks.json
-Wrote /home/runner/work/deadoralive/deadoralive/results/history/stocks_2026-12-04.json
+Wrote /home/runner/work/deadoralive/deadoralive/results/history/stocks_2026-12-11.json
 Wrote /home/runner/work/deadoralive/deadoralive/docs/stocks/latest.json
-[stocks] Verdict tally: {'ALIVE': 4, 'FADING': 14, 'DEAD': 3, 'TOO FEW TRADES': 23}
+[stocks] Verdict tally: {'ALIVE': 3, 'FADING': 14, 'DEAD': 4, 'TOO FEW TRADES': 23}
 
 [stocks] SUSPICIOUS RESULTS (OOS PF > 5.0 or Sharpe > 4.0) — treat as a possible bug, per spec_v2 §6:
-  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'SPY', 'tf': '1d', 'oos_pf': np.float64(116.17490290899752), 'oos_sharpe': np.float64(0.7644547750866821)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'SPY', 'tf': '1d', 'oos_pf': np.float64(46.20887590135932), 'oos_sharpe': np.float64(0.6759045653204384)}
+  - {'strategy_id': 'rsi_mr', 'params': 'exit70', 'asset': 'SPY', 'tf': '1d', 'oos_pf': np.float64(6.469672529320024), 'oos_sharpe': np.float64(0.6131665333670644)}
+  - {'strategy_id': 'grid_bot', 'params': 'range20-grid20', 'asset': 'SPY', 'tf': '1d', 'oos_pf': np.float64(17.265152783931025), 'oos_sharpe': np.float64(0.4115037952253469)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'SPY', 'tf': '1d', 'oos_pf': np.float64(16.685194843761167), 'oos_sharpe': np.float64(0.6415345054647384)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'SPY', 'tf': '1d', 'oos_pf': np.float64(21.2500026155523), 'oos_sharpe': np.float64(0.6451551227124059)}
   - {'strategy_id': 'rsi_mr', 'params': 'exit50', 'asset': 'QQQ', 'tf': '1d', 'oos_pf': np.float64(6.0054896438124485), 'oos_sharpe': np.float64(0.2614063345986319)}
-  - {'strategy_id': 'rsi_mr', 'params': 'exit70', 'asset': 'QQQ', 'tf': '1d', 'oos_pf': np.float64(34.349156413166924), 'oos_sharpe': np.float64(0.7152970548528549)}
-  - {'strategy_id': 'grid_bot', 'params': 'range30-grid20', 'asset': 'QQQ', 'tf': '1d', 'oos_pf': np.float64(31.480402617965364), 'oos_sharpe': np.float64(0.6270217721256242)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'QQQ', 'tf': '1d', 'oos_pf': np.float64(8.683329872236198), 'oos_sharpe': np.float64(0.6217071706411702)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'QQQ', 'tf': '1d', 'oos_pf': np.float64(10.696418140030257), 'oos_sharpe': np.float64(0.41176129083874696)}
+  - {'strategy_id': 'rsi_mr', 'params': 'exit70', 'asset': 'QQQ', 'tf': '1d', 'oos_pf': np.float64(8.002005649721399), 'oos_sharpe': np.float64(0.6402086826102966)}
+  - {'strategy_id': 'grid_bot', 'params': 'range30-grid20', 'asset': 'QQQ', 'tf': '1d', 'oos_pf': np.float64(7.327129112257933), 'oos_sharpe': np.float64(0.44759866621201516)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'QQQ', 'tf': '1d', 'oos_pf': np.float64(7.246054931797867), 'oos_sharpe': np.float64(0.5570693581601794)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'QQQ', 'tf': '1d', 'oos_pf': np.float64(8.617669810463171), 'oos_sharpe': np.float64(0.34483055795723977)}
 Wrote /home/runner/work/deadoralive/deadoralive/docs/stocks/index.html
 Wrote /home/runner/work/deadoralive/deadoralive/docs/stocks/methodology.html
 Wrote /home/runner/work/deadoralive/deadoralive/docs/api/v1/stocks/latest.json (spec_v3 §B)
-[run_weekly] [macro] GLD 1d: as_of=2026-12-04, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] [macro] SLV 1d: as_of=2026-12-04, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] [macro] USO 1d: as_of=2026-12-04, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] [macro] EURUSD 1d: as_of=2026-12-04, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
-[run_weekly] [macro] USDJPY 1d: as_of=2026-12-04, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [macro] GLD 1d: as_of=2026-12-11, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [macro] SLV 1d: as_of=2026-12-11, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [macro] USO 1d: as_of=2026-12-11, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [macro] EURUSD 1d: as_of=2026-12-11, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
+[run_weekly] [macro] USDJPY 1d: as_of=2026-12-11, 24 rows (22 strategy variants + 2 reference), 7 popular-combo rows, 6 bot-template rows
 
 [macro] Wrote 120 rows to /home/runner/work/deadoralive/deadoralive/results/latest_macro.json
-Wrote /home/runner/work/deadoralive/deadoralive/results/history/macro_2026-12-04.json
+Wrote /home/runner/work/deadoralive/deadoralive/results/history/macro_2026-12-11.json
 Wrote /home/runner/work/deadoralive/deadoralive/docs/macro/latest.json
-[macro] Verdict tally: {'ALIVE': 8, 'FADING': 30, 'DEAD': 14, 'TOO FEW TRADES': 58}
+[macro] Verdict tally: {'ALIVE': 6, 'FADING': 28, 'DEAD': 18, 'TOO FEW TRADES': 58}
 
 [macro] SUSPICIOUS RESULTS (OOS PF > 5.0 or Sharpe > 4.0) — treat as a possible bug, per spec_v2 §6:
   - {'strategy_id': 'sma_cross', 'params': '10-50', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(8.284399482704393), 'oos_sharpe': np.float64(1.121757809156699)}
-  - {'strategy_id': 'sma_cross', 'params': '20-100', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(8.030517745773611), 'oos_sharpe': np.float64(1.2399937717818905)}
+  - {'strategy_id': 'sma_cross', 'params': '20-100', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(7.70864532710704), 'oos_sharpe': np.float64(1.1996380188923585)}
   - {'strategy_id': 'ema_cross', 'params': '12-26', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(10.397911961970827), 'oos_sharpe': np.float64(1.287024998616181)}
-  - {'strategy_id': 'above_sma', 'params': 'n200', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(102.78146695744337), 'oos_sharpe': np.float64(1.2171805861849119)}
+  - {'strategy_id': 'above_sma', 'params': 'n200', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(98.03204325578629), 'oos_sharpe': np.float64(1.177450508902894)}
   - {'strategy_id': 'above_sma', 'params': 'n50', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(8.466026641825827), 'oos_sharpe': np.float64(1.2292702794800547)}
-  - {'strategy_id': 'donchian', 'params': '55-20', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(11.389763359088318), 'oos_sharpe': np.float64(1.1353348092075117)}
-  - {'strategy_id': 'rsi_mr', 'params': 'exit50', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(30.515148528924012), 'oos_sharpe': np.float64(0.7894280736889321)}
-  - {'strategy_id': 'tsmom', 'params': 'n90', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(26.152383194828996), 'oos_sharpe': np.float64(1.2601592009309748)}
+  - {'strategy_id': 'donchian', 'params': '55-20', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(11.389763359088318), 'oos_sharpe': np.float64(1.135334809207512)}
+  - {'strategy_id': 'rsi_mr', 'params': 'exit50', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(30.358273518825452), 'oos_sharpe': np.float64(0.7670606250020928)}
+  - {'strategy_id': 'tsmom', 'params': 'n90', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(25.127415579831727), 'oos_sharpe': np.float64(1.2198141296554195)}
   - {'strategy_id': 'dip_pct', 'params': '-5pct-5bar', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(7.191517872508053), 'oos_sharpe': np.float64(0.4602446741056287)}
   - {'strategy_id': 'ema_9_21', 'params': '9-21', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(5.850441367601423), 'oos_sharpe': np.float64(1.1528048259197565)}
-  - {'strategy_id': 'ichimoku_cloud', 'params': '9-26-52', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(12.90744684535667), 'oos_sharpe': np.float64(1.3097180453903192)}
+  - {'strategy_id': 'ichimoku_cloud', 'params': '9-26-52', 'asset': 'GLD', 'tf': '1d', 'oos_pf': np.float64(12.816992429499548), 'oos_sharpe': np.float64(1.2987058961305353)}
   - {'strategy_id': 'sma_cross', 'params': '10-50', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(5.243336806952771), 'oos_sharpe': np.float64(0.9629523854524259)}
-  - {'strategy_id': 'sma_cross', 'params': '20-100', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(28.713323223778765), 'oos_sharpe': np.float64(1.2177759274351265)}
-  - {'strategy_id': 'above_sma', 'params': 'n200', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(5.628009912222466), 'oos_sharpe': np.float64(0.8221798191547385)}
+  - {'strategy_id': 'sma_cross', 'params': '20-100', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(20.491154105411688), 'oos_sharpe': np.float64(1.1935671553007532)}
+  - {'strategy_id': 'above_sma', 'params': 'n200', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(5.091973368601059), 'oos_sharpe': np.float64(0.7991043122881453)}
   - {'strategy_id': 'donchian', 'params': '55-20', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(12.158518937987562), 'oos_sharpe': np.float64(1.1719913036949736)}
-  - {'strategy_id': 'supertrend', 'params': '10-3', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(5.460373035441464), 'oos_sharpe': np.float64(1.0477789245049474)}
-  - {'strategy_id': 'tsmom', 'params': 'n30', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(6.835158739986178), 'oos_sharpe': np.float64(1.198967289014807)}
-  - {'strategy_id': 'tsmom', 'params': 'n90', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(6.883894216365895), 'oos_sharpe': np.float64(1.0668855998841489)}
+  - {'strategy_id': 'tsmom', 'params': 'n30', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(6.835158739986178), 'oos_sharpe': np.float64(1.1989672890148069)}
+  - {'strategy_id': 'tsmom', 'params': 'n90', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(6.340361895805351), 'oos_sharpe': np.float64(1.0434963032752278)}
   - {'strategy_id': 'ichimoku_cloud', 'params': '9-26-52', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(12.208979381938816), 'oos_sharpe': np.float64(1.2442158230767626)}
   - {'strategy_id': 'supertrend_ema200', 'params': 'st10.3-ema200', 'asset': 'SLV', 'tf': '1d', 'oos_pf': np.float64(5.009568265386609), 'oos_sharpe': np.float64(1.0271428651719847)}
-  - {'strategy_id': 'sma_cross', 'params': '10-50', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(7.244482415190625), 'oos_sharpe': np.float64(1.0668899480360436)}
-  - {'strategy_id': 'bb_mr', 'params': '20-2', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(34.26785174536936), 'oos_sharpe': np.float64(0.8236311211376329)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(9.306472406646074), 'oos_sharpe': np.float64(0.6916121952795785)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(15.98831352066472), 'oos_sharpe': np.float64(1.0888269219649085)}
-  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(7.969749802669822), 'oos_sharpe': np.float64(0.9338021512069256)}
+  - {'strategy_id': 'sma_cross', 'params': '10-50', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(7.244482415190625), 'oos_sharpe': np.float64(1.0668899480360434)}
+  - {'strategy_id': 'bb_mr', 'params': '20-2', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(34.26785174536936), 'oos_sharpe': np.float64(0.823631121137633)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(6.722076560162427), 'oos_sharpe': np.float64(0.5490378088204183)}
+  - {'strategy_id': 'dca_bot', 'params': 'sostep2.5', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(11.001703869260835), 'oos_sharpe': np.float64(0.8814224444294403)}
+  - {'strategy_id': 'dca_bot_sl', 'params': 'sostep2.5-sl15', 'asset': 'USO', 'tf': '1d', 'oos_pf': np.float64(6.7302131499910685), 'oos_sharpe': np.float64(0.7116075963575227)}
   - {'strategy_id': 'above_sma', 'params': 'n200', 'asset': 'EURUSD', 'tf': '1d', 'oos_pf': np.float64(6.327683026250065), 'oos_sharpe': np.float64(0.6140426323362961)}
   - {'strategy_id': 'bb_breakout', 'params': '20-2', 'asset': 'EURUSD', 'tf': '1d', 'oos_pf': np.float64(6.230649192255339), 'oos_sharpe': np.float64(0.48963282086447324)}
-  - {'strategy_id': 'dca_bot', 'params': 'sostep1.5', 'asset': 'EURUSD', 'tf': '1d', 'oos_pf': np.float64(5.102533495119562), 'oos_sharpe': np.float64(0.4201224185965379)}
-  - {'strategy_id': 'sma_cross', 'params': '20-100', 'asset': 'USDJPY', 'tf': '1d', 'oos_pf': np.float64(18.336066556534032), 'oos_sharpe': np.float64(0.4502996933976863)}
-  - {'strategy_id': 'donchian', 'params': '55-20', 'asset': 'USDJPY', 'tf': '1d', 'oos_pf': np.float64(15.335393596427432), 'oos_sharpe': np.float64(0.33714278940095793)}
+  - {'strategy_id': 'donchian', 'params': '55-20', 'asset': 'USDJPY', 'tf': '1d', 'oos_pf': np.float64(11.24886970189896), 'oos_sharpe': np.float64(0.2506428928382645)}
 Wrote /home/runner/work/deadoralive/deadoralive/docs/macro/index.html
 Wrote /home/runner/work/deadoralive/deadoralive/docs/macro/methodology.html
 Wrote /home/runner/work/deadoralive/deadoralive/docs/api/v1/macro/latest.json (spec_v3 §B)
