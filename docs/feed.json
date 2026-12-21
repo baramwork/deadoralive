@@ -5,6 +5,13 @@
   "feed_url": "https://getjogak-sketch.github.io/deadoralive/feed.json",
   "items": [
     {
+      "id": "https://getjogak-sketch.github.io/deadoralive/digest/2026-12-21.html",
+      "url": "https://getjogak-sketch.github.io/deadoralive/digest/2026-12-21.html",
+      "title": "Week of 2026-12-21: 5 alive / 14 fading / 52 dead \u2014 what changed",
+      "content_html": "<ul><li>This run covers 140 strategy/asset/timeframe rows: 5 ALIVE, 14 FADING, 52 DEAD, 17 with too few trades.</li><li>5 verdict(s) changed since the 2026-12-14 run.</li><li>Among rows with at least 30 out-of-sample trades, the highest was 17.24 (DCA bot with stop-loss (3Commas-style) (sostep2.5-sl15) on ETHUSD 1d); the lowest was 0.38 (Grid bot (Pionex-style spot grid) (range30-grid20) on ETHUSD 1d).</li></ul><h2>Verdict changes</h2><ul><li>DCA bot (3Commas-style safety orders) (sostep1.5) on ETHUSD 4h: DEAD &rarr; ALIVE</li><li>Donchian/Turtle breakout (55-20) on BTCUSD 4h: DEAD &rarr; FADING</li><li>Grid bot (Pionex-style spot grid) (range30-grid20) on BTCUSD 4h: FADING &rarr; DEAD</li><li>SMA crossover (20-100) on ETHUSD 4h: DEAD &rarr; FADING</li><li>Time-series momentum (n30) on BTCUSD 1d: DEAD &rarr; FADING</li></ul><p><strong>Biggest fee drag:</strong> 687.8% on DCA bot (3Commas-style safety orders) (sostep1.5) on ETHUSD 1d.</p>",
+      "date_published": "2026-12-21T00:00:00Z"
+    },
+    {
       "id": "https://getjogak-sketch.github.io/deadoralive/digest/2026-12-14.html",
       "url": "https://getjogak-sketch.github.io/deadoralive/digest/2026-12-14.html",
       "title": "Week of 2026-12-14: 5 alive / 11 fading / 55 dead \u2014 what changed",

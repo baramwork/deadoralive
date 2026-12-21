@@ -28,38 +28,38 @@
   now = pd.Timestamp.utcnow().tz_localize(None) if now is None else now
 /home/runner/work/deadoralive/deadoralive/fetch_data.py:373: Pandas4Warning: Timestamp.utcnow is deprecated and will be removed in a future version. Use Timestamp.now('UTC') instead.
   now = pd.Timestamp.utcnow().tz_localize(None) if now is None else now
-[fetch_data] BTCUSD 1d: wrote 3406 rows (2017-08-17 00:00:00 .. 2026-12-13 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/BTCUSD_1d.csv
-[fetch_data] BTCUSD 4h: wrote 20439 rows (2017-08-17 00:00:00 .. 2026-12-14 08:00:00) -> /home/runner/work/deadoralive/deadoralive/data/BTCUSD_4h.csv
-[fetch_data] ETHUSD 1d: wrote 3406 rows (2017-08-17 00:00:00 .. 2026-12-13 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/ETHUSD_1d.csv
-[fetch_data] ETHUSD 4h: wrote 20439 rows (2017-08-17 00:00:00 .. 2026-12-14 08:00:00) -> /home/runner/work/deadoralive/deadoralive/data/ETHUSD_4h.csv
-[fetch_data] (Upbit) KRW-BTC 1d: wrote 3361 rows (2017-10-01 00:00:00 .. 2026-12-13 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/KRW-BTC_1d.csv
-[fetch_data] (Upbit) KRW-BTC 4h: wrote 20166 rows (2017-10-01 00:00:00 .. 2026-12-14 08:00:00) -> /home/runner/work/deadoralive/deadoralive/data/KRW-BTC_4h.csv
-[fetch_data] (Upbit) KRW-ETH 1d: wrote 3358 rows (2017-10-01 00:00:00 .. 2026-12-13 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/KRW-ETH_1d.csv
-[fetch_data] (Upbit) KRW-ETH 4h: wrote 20143 rows (2017-10-01 00:00:00 .. 2026-12-14 08:00:00) -> /home/runner/work/deadoralive/deadoralive/data/KRW-ETH_4h.csv
+[fetch_data] BTCUSD 1d: wrote 3413 rows (2017-08-17 00:00:00 .. 2026-12-20 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/BTCUSD_1d.csv
+[fetch_data] BTCUSD 4h: wrote 20479 rows (2017-08-17 00:00:00 .. 2026-12-21 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/BTCUSD_4h.csv
+[fetch_data] ETHUSD 1d: wrote 3413 rows (2017-08-17 00:00:00 .. 2026-12-20 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/ETHUSD_1d.csv
+[fetch_data] ETHUSD 4h: wrote 20479 rows (2017-08-17 00:00:00 .. 2026-12-21 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/ETHUSD_4h.csv
+[fetch_data] (Upbit) KRW-BTC 1d: wrote 3368 rows (2017-10-01 00:00:00 .. 2026-12-20 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/KRW-BTC_1d.csv
+[fetch_data] (Upbit) KRW-BTC 4h: wrote 20206 rows (2017-10-01 00:00:00 .. 2026-12-21 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/KRW-BTC_4h.csv
+[fetch_data] (Upbit) KRW-ETH 1d: wrote 3365 rows (2017-10-01 00:00:00 .. 2026-12-20 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/KRW-ETH_1d.csv
+[fetch_data] (Upbit) KRW-ETH 4h: wrote 20183 rows (2017-10-01 00:00:00 .. 2026-12-21 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/KRW-ETH_4h.csv
 [fetch_data] (stocks) SPY: source=yahoo
-[fetch_data] (stocks) SPY 1d: wrote 6777 rows (2000-01-03 00:00:00 .. 2026-12-11 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/SPY_1d.csv
+[fetch_data] (stocks) SPY 1d: wrote 6782 rows (2000-01-03 00:00:00 .. 2026-12-18 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/SPY_1d.csv
 [fetch_data] (stocks) QQQ: source=yahoo
-[fetch_data] (stocks) QQQ 1d: wrote 6777 rows (2000-01-03 00:00:00 .. 2026-12-11 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/QQQ_1d.csv
-[fetch_data] (macro) GLD 1d: source=yahoo, wrote 5018 rows (2007-01-03 00:00:00 .. 2026-12-11 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/GLD_1d.csv
-[fetch_data] (macro) SLV 1d: source=yahoo, wrote 5018 rows (2007-01-03 00:00:00 .. 2026-12-11 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/SLV_1d.csv
-[fetch_data] (macro) USO 1d: source=yahoo, wrote 5018 rows (2007-01-03 00:00:00 .. 2026-12-11 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/USO_1d.csv
-[fetch_data] (macro) EURUSD 1d: source=yahoo, wrote 5173 rows (2007-01-01 00:00:00 .. 2026-12-11 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/EURUSD_1d.csv
-[fetch_data] (macro) USDJPY 1d: source=yahoo, wrote 5173 rows (2007-01-01 00:00:00 .. 2026-12-11 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/USDJPY_1d.csv
-total 9832
-drwxr-xr-x 2 runner runner    4096 Dec 14 14:43 .
-drwxr-xr-x 9 runner runner    4096 Dec 14 14:44 ..
--rw-r--r-- 1 runner runner  197122 Dec 14 14:44 BTCUSD_1d.csv
--rw-r--r-- 1 runner runner 1351002 Dec 14 14:44 BTCUSD_4h.csv
--rw-r--r-- 1 runner runner  184268 Dec 14 14:44 ETHUSD_1d.csv
--rw-r--r-- 1 runner runner 1272646 Dec 14 14:44 ETHUSD_4h.csv
--rw-r--r-- 1 runner runner  465681 Dec 14 14:45 EURUSD_1d.csv
--rw-r--r-- 1 runner runner  468014 Dec 14 14:45 GLD_1d.csv
--rw-r--r-- 1 runner runner  231848 Dec 14 14:44 KRW-BTC_1d.csv
--rw-r--r-- 1 runner runner 1555671 Dec 14 14:44 KRW-BTC_4h.csv
--rw-r--r-- 1 runner runner  216925 Dec 14 14:44 KRW-ETH_1d.csv
--rw-r--r-- 1 runner runner 1465849 Dec 14 14:45 KRW-ETH_4h.csv
--rw-r--r-- 1 runner runner  619523 Dec 14 14:45 QQQ_1d.csv
--rw-r--r-- 1 runner runner  470839 Dec 14 14:45 SLV_1d.csv
--rw-r--r-- 1 runner runner  624382 Dec 14 14:45 SPY_1d.csv
--rw-r--r-- 1 runner runner  457352 Dec 14 14:45 USDJPY_1d.csv
--rw-r--r-- 1 runner runner  457752 Dec 14 14:45 USO_1d.csv
+[fetch_data] (stocks) QQQ 1d: wrote 6782 rows (2000-01-03 00:00:00 .. 2026-12-18 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/QQQ_1d.csv
+[fetch_data] (macro) GLD 1d: source=yahoo, wrote 5023 rows (2007-01-03 00:00:00 .. 2026-12-18 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/GLD_1d.csv
+[fetch_data] (macro) SLV 1d: source=yahoo, wrote 5023 rows (2007-01-03 00:00:00 .. 2026-12-18 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/SLV_1d.csv
+[fetch_data] (macro) USO 1d: source=yahoo, wrote 5023 rows (2007-01-03 00:00:00 .. 2026-12-18 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/USO_1d.csv
+[fetch_data] (macro) EURUSD 1d: source=yahoo, wrote 5178 rows (2007-01-01 00:00:00 .. 2026-12-18 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/EURUSD_1d.csv
+[fetch_data] (macro) USDJPY 1d: source=yahoo, wrote 5178 rows (2007-01-01 00:00:00 .. 2026-12-18 00:00:00) -> /home/runner/work/deadoralive/deadoralive/data/USDJPY_1d.csv
+total 9860
+drwxr-xr-x 2 runner runner    4096 Dec 21 06:03 .
+drwxr-xr-x 9 runner runner    4096 Dec 21 06:03 ..
+-rw-r--r-- 1 runner runner  197542 Dec 21 06:03 BTCUSD_1d.csv
+-rw-r--r-- 1 runner runner 1353719 Dec 21 06:03 BTCUSD_4h.csv
+-rw-r--r-- 1 runner runner  184659 Dec 21 06:03 ETHUSD_1d.csv
+-rw-r--r-- 1 runner runner 1275185 Dec 21 06:03 ETHUSD_4h.csv
+-rw-r--r-- 1 runner runner  466133 Dec 21 06:05 EURUSD_1d.csv
+-rw-r--r-- 1 runner runner  468481 Dec 21 06:05 GLD_1d.csv
+-rw-r--r-- 1 runner runner  232331 Dec 21 06:03 KRW-BTC_1d.csv
+-rw-r--r-- 1 runner runner 1558750 Dec 21 06:04 KRW-BTC_4h.csv
+-rw-r--r-- 1 runner runner  217385 Dec 21 06:04 KRW-ETH_1d.csv
+-rw-r--r-- 1 runner runner 1468809 Dec 21 06:05 KRW-ETH_4h.csv
+-rw-r--r-- 1 runner runner  619977 Dec 21 06:05 QQQ_1d.csv
+-rw-r--r-- 1 runner runner  471274 Dec 21 06:05 SLV_1d.csv
+-rw-r--r-- 1 runner runner  624850 Dec 21 06:05 SPY_1d.csv
+-rw-r--r-- 1 runner runner  457800 Dec 21 06:05 USDJPY_1d.csv
+-rw-r--r-- 1 runner runner  458233 Dec 21 06:05 USO_1d.csv

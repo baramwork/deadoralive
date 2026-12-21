@@ -1,0 +1,234 @@
+{
+  "edition": "stocks",
+  "as_of": "2026-12-18",
+  "tally": {
+    "ALIVE": 4,
+    "FADING": 13,
+    "DEAD": 4,
+    "TOO FEW TRADES": 23
+  },
+  "first_week": false,
+  "prev_as_of": "2026-12-11",
+  "flips": [
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "params": "range10-grid20",
+      "asset": "SPY",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "ALIVE"
+    },
+    {
+      "strategy_id": "vol_breakout",
+      "strategy_name": "Larry Williams volatility breakout",
+      "params": "k0.7",
+      "asset": "QQQ",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "ALIVE"
+    }
+  ],
+  "biggest_fee_drag": {
+    "strategy_id": "vol_breakout",
+    "strategy_name": "Larry Williams volatility breakout",
+    "type": "onebar",
+    "params": "k0.5",
+    "asset": "SPY",
+    "timeframe": "1d",
+    "as_of": "2026-12-18",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": -0.6642843567870771,
+      "cagr": -0.0428533639008527,
+      "bh_return": 3.0745248591545655,
+      "n_trades": 2650,
+      "win_rate": 50.83018867924528,
+      "profit_factor": 0.8990972664500966,
+      "mdd": 77.48485978471513,
+      "bh_mdd": 56.473669178171626,
+      "sharpe": -0.32571413347621037,
+      "exposure": 69.39490445859873,
+      "max_consec_loss": 9,
+      "avg_trade_return": -0.0003574695223426904
+    },
+    "oos": {
+      "total_return": 0.1801179824039063,
+      "cagr": 0.08669080372865778,
+      "bh_return": 0.203846386196179,
+      "n_trades": 216,
+      "win_rate": 57.870370370370374,
+      "profit_factor": 1.3348710000385542,
+      "mdd": 6.4982329782454995,
+      "bh_mdd": 18.9989041295049,
+      "sharpe": 0.8362589141706418,
+      "exposure": 71.31474103585657,
+      "max_consec_loss": 4,
+      "avg_trade_return": 0.0008023527839494003,
+      "fee_drag": 0.10649660736859246
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "k=0.4",
+          "oos_pf": 1.2108040943699112,
+          "oos_n_trades": 260
+        },
+        {
+          "params": "k=0.5",
+          "oos_pf": 1.3348710000385542,
+          "oos_n_trades": 216
+        },
+        {
+          "params": "k=0.6",
+          "oos_pf": 1.3608523337758165,
+          "oos_n_trades": 171
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "edition": "stocks"
+  },
+  "best_pf": {
+    "strategy_id": "dca_bot",
+    "strategy_name": "DCA bot (3Commas-style safety orders)",
+    "type": "lotsim",
+    "params": "sostep1.5",
+    "asset": "SPY",
+    "timeframe": "1d",
+    "as_of": "2026-12-18",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": 1.6435759612289553,
+      "cagr": 0.03977998698175056,
+      "bh_return": 3.0745248591545655,
+      "n_trades": 230,
+      "win_rate": 99.56521739130434,
+      "profit_factor": 570.1151649341875,
+      "mdd": 42.92478100397988,
+      "bh_mdd": 56.473669178171626,
+      "sharpe": 0.34998214917131965,
+      "exposure": 96.3375796178344,
+      "max_consec_loss": 1,
+      "avg_trade_return": 0.01470682365743362,
+      "max_deal_dd": 0.5348946730598171
+    },
+    "oos": {
+      "total_return": 0.1696106577185197,
+      "cagr": 0.08182297133607741,
+      "bh_return": 0.203846386196179,
+      "n_trades": 42,
+      "win_rate": 97.61904761904762,
+      "profit_factor": 98.40900117512497,
+      "mdd": 13.362603264881,
+      "bh_mdd": 18.9989041295049,
+      "sharpe": 0.7399176973090109,
+      "exposure": 91.63346613545816,
+      "max_consec_loss": 1,
+      "avg_trade_return": 0.014297908268224645,
+      "fee_drag": 0.008677010754360781,
+      "max_deal_dd": 0.18822507847153588
+    },
+    "suspicious": true,
+    "robustness": {
+      "grid": [
+        {
+          "params": "so_step_pct=1.125",
+          "oos_pf": 13.942842050801286,
+          "oos_n_trades": 40
+        },
+        {
+          "params": "so_step_pct=1.5",
+          "oos_pf": 98.40900117512497,
+          "oos_n_trades": 42
+        },
+        {
+          "params": "so_step_pct=1.875",
+          "oos_pf": "inf",
+          "oos_n_trades": 37
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "stocks"
+  },
+  "worst_pf": {
+    "strategy_id": "grid_bot",
+    "strategy_name": "Grid bot (Pionex-style spot grid)",
+    "type": "lotsim",
+    "params": "range10-grid20",
+    "asset": "QQQ",
+    "timeframe": "1d",
+    "as_of": "2026-12-18",
+    "verdict": "DEAD",
+    "is": {
+      "total_return": -0.4940526492721593,
+      "cagr": -0.02696935245196508,
+      "bh_return": 4.56814254090479,
+      "n_trades": 2462,
+      "win_rate": 79.20389926888708,
+      "profit_factor": 0.6161624167001515,
+      "mdd": 50.87070250354731,
+      "bh_mdd": 82.96390703529309,
+      "sharpe": -0.5257655312950728,
+      "exposure": 34.37898089171975,
+      "max_consec_loss": 18,
+      "avg_trade_return": -0.0053720589069315506,
+      "max_deal_dd": null
+    },
+    "oos": {
+      "total_return": -0.04791067224706147,
+      "cagr": -0.024344776986108374,
+      "bh_return": 0.26624103094714924,
+      "n_trades": 170,
+      "win_rate": 76.47058823529412,
+      "profit_factor": 0.6204437089395092,
+      "mdd": 6.9404868523878065,
+      "bh_mdd": 22.88330692157109,
+      "sharpe": -0.5762057202261249,
+      "exposure": 42.03187250996016,
+      "max_consec_loss": 10,
+      "avg_trade_return": -0.005646973652389564,
+      "fee_drag": 0.0032620502526518047,
+      "max_deal_dd": null
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "range_pct=7.5",
+          "oos_pf": 0.4811036595538747,
+          "oos_n_trades": 203
+        },
+        {
+          "params": "range_pct=10.0",
+          "oos_pf": 0.6204437089395092,
+          "oos_n_trades": 170
+        },
+        {
+          "params": "range_pct=12.5",
+          "oos_pf": 0.6415818136879522,
+          "oos_n_trades": 118
+        }
+      ],
+      "share_pf_ge_1": 0.0,
+      "n_pass": 0,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "stocks"
+  },
+  "n_rows": 70,
+  "title": "Week of 2026-12-18: 4 alive / 13 fading / 4 dead \u2014 what changed",
+  "markdown": "# Week of 2026-12-18: 4 alive / 13 fading / 4 dead \u2014 what changed\n\n- This run covers 70 strategy/asset/timeframe rows: 4 ALIVE, 13 FADING, 4 DEAD, 23 with too few trades.\n- 2 verdict(s) changed since the 2026-12-11 run.\n- Among rows with at least 30 out-of-sample trades, the highest was 98.41 (DCA bot (3Commas-style safety orders) (sostep1.5) on SPY 1d); the lowest was 0.62 (Grid bot (Pionex-style spot grid) (range10-grid20) on QQQ 1d).\n\n## Verdict changes\n- Grid bot (Pionex-style spot grid) (range10-grid20) on SPY 1d: FADING -> ALIVE\n- Larry Williams volatility breakout (k0.7) on QQQ 1d: FADING -> ALIVE\n\nBiggest fee drag: 10.6% on Larry Williams volatility breakout (k0.5) on SPY 1d.\n\nThis digest restates numbers already published on the site; it is not investment advice.",
+  "html_body": "<ul><li>This run covers 70 strategy/asset/timeframe rows: 4 ALIVE, 13 FADING, 4 DEAD, 23 with too few trades.</li><li>2 verdict(s) changed since the 2026-12-11 run.</li><li>Among rows with at least 30 out-of-sample trades, the highest was 98.41 (DCA bot (3Commas-style safety orders) (sostep1.5) on SPY 1d); the lowest was 0.62 (Grid bot (Pionex-style spot grid) (range10-grid20) on QQQ 1d).</li></ul><h2>Verdict changes</h2><ul><li>Grid bot (Pionex-style spot grid) (range10-grid20) on SPY 1d: FADING &rarr; ALIVE</li><li>Larry Williams volatility breakout (k0.7) on QQQ 1d: FADING &rarr; ALIVE</li></ul><p><strong>Biggest fee drag:</strong> 10.6% on Larry Williams volatility breakout (k0.5) on SPY 1d.</p>"
+}

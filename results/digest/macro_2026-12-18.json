@@ -1,0 +1,243 @@
+{
+  "edition": "macro",
+  "as_of": "2026-12-18",
+  "tally": {
+    "ALIVE": 6,
+    "FADING": 27,
+    "DEAD": 18,
+    "TOO FEW TRADES": 59
+  },
+  "first_week": false,
+  "prev_as_of": "2026-12-11",
+  "flips": [
+    {
+      "strategy_id": "bb_breakout",
+      "strategy_name": "Bollinger breakout",
+      "params": "20-2",
+      "asset": "SLV",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "TOO FEW TRADES"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "params": "range20-grid20",
+      "asset": "USDJPY",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "TOO FEW TRADES"
+    },
+    {
+      "strategy_id": "grid_bot",
+      "strategy_name": "Grid bot (Pionex-style spot grid)",
+      "params": "range20-grid20",
+      "asset": "USO",
+      "timeframe": "1d",
+      "from": "FADING",
+      "to": "ALIVE"
+    }
+  ],
+  "biggest_fee_drag": {
+    "strategy_id": "vol_breakout",
+    "strategy_name": "Larry Williams volatility breakout",
+    "type": "onebar",
+    "params": "k0.5",
+    "asset": "SLV",
+    "timeframe": "1d",
+    "as_of": "2026-12-18",
+    "verdict": "FADING",
+    "is": {
+      "total_return": 1.6988965679949315,
+      "cagr": 0.0569009045058555,
+      "bh_return": 1.1390333233586478,
+      "n_trades": 1837,
+      "win_rate": 49.101796407185624,
+      "profit_factor": 1.1181547036199428,
+      "mdd": 57.554065425959,
+      "bh_mdd": 76.2801514255676,
+      "sharpe": 0.3939341031794637,
+      "exposure": 66.68878566688787,
+      "max_consec_loss": 13,
+      "avg_trade_return": 0.0007001268906142103
+    },
+    "oos": {
+      "total_return": 0.2698165482278123,
+      "cagr": 0.12739770547205254,
+      "bh_return": 0.3967561011733185,
+      "n_trades": 200,
+      "win_rate": 53.0,
+      "profit_factor": 1.1761556690688264,
+      "mdd": 43.937348660752015,
+      "bh_mdd": 65.11363571504587,
+      "sharpe": 0.6077519616588444,
+      "exposure": 65.73705179282868,
+      "max_consec_loss": 8,
+      "avg_trade_return": 0.0015045443738930908,
+      "fee_drag": 0.10575929825429631
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "k=0.4",
+          "oos_pf": 1.082246222697873,
+          "oos_n_trades": 251
+        },
+        {
+          "params": "k=0.5",
+          "oos_pf": 1.1761556690688264,
+          "oos_n_trades": 200
+        },
+        {
+          "params": "k=0.6",
+          "oos_pf": 1.2235287654152638,
+          "oos_n_trades": 161
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "edition": "macro"
+  },
+  "best_pf": {
+    "strategy_id": "dca_bot",
+    "strategy_name": "DCA bot (3Commas-style safety orders)",
+    "type": "lotsim",
+    "params": "sostep2.5",
+    "asset": "USO",
+    "timeframe": "1d",
+    "as_of": "2026-12-18",
+    "verdict": "ALIVE",
+    "is": {
+      "total_return": 0.23081912200141463,
+      "cagr": 0.0116433146439332,
+      "bh_return": -0.8218818272984303,
+      "n_trades": 377,
+      "win_rate": 99.73474801061008,
+      "profit_factor": 7.0896478920081965,
+      "mdd": 77.1837051697567,
+      "bh_mdd": 98.18692538851106,
+      "sharpe": 0.1543136299163625,
+      "exposure": 91.66113691661137,
+      "max_consec_loss": 1,
+      "avg_trade_return": 0.012676159181024625,
+      "max_deal_dd": 0.9504232216438506
+    },
+    "oos": {
+      "total_return": 0.3711121539722584,
+      "cagr": 0.171681422447449,
+      "bh_return": 0.8537445560046482,
+      "n_trades": 149,
+      "win_rate": 99.32885906040269,
+      "profit_factor": 14.24449412885039,
+      "mdd": 17.416216573673417,
+      "bh_mdd": 32.4856223128656,
+      "sharpe": 0.9880627229665424,
+      "exposure": 70.3187250996016,
+      "max_consec_loss": 1,
+      "avg_trade_return": 0.013665875673840078,
+      "fee_drag": 0.013024366070737647,
+      "max_deal_dd": 0.23576757269091217
+    },
+    "suspicious": true,
+    "robustness": {
+      "grid": [
+        {
+          "params": "so_step_pct=1.875",
+          "oos_pf": 9.62289637527074,
+          "oos_n_trades": 108
+        },
+        {
+          "params": "so_step_pct=2.5",
+          "oos_pf": 14.24449412885039,
+          "oos_n_trades": 149
+        },
+        {
+          "params": "so_step_pct=3.125",
+          "oos_pf": 13.998518252143269,
+          "oos_n_trades": 136
+        }
+      ],
+      "share_pf_ge_1": 1.0,
+      "n_pass": 3,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "macro"
+  },
+  "worst_pf": {
+    "strategy_id": "grid_bot",
+    "strategy_name": "Grid bot (Pionex-style spot grid)",
+    "type": "lotsim",
+    "params": "range10-grid20",
+    "asset": "SLV",
+    "timeframe": "1d",
+    "as_of": "2026-12-18",
+    "verdict": "DEAD",
+    "is": {
+      "total_return": -0.6517000999570539,
+      "cagr": -0.057093706606843875,
+      "bh_return": 1.1390333233586478,
+      "n_trades": 2115,
+      "win_rate": 75.0354609929078,
+      "profit_factor": 0.44897665830234074,
+      "mdd": 65.47092285006022,
+      "bh_mdd": 76.2801514255676,
+      "sharpe": -0.9787296129357888,
+      "exposure": 48.92722848927228,
+      "max_consec_loss": 30,
+      "avg_trade_return": -0.009688961267662218,
+      "max_deal_dd": null
+    },
+    "oos": {
+      "total_return": -0.32874895797461445,
+      "cagr": -0.18135118824540197,
+      "bh_return": 0.3967561011733185,
+      "n_trades": 339,
+      "win_rate": 64.0117994100295,
+      "profit_factor": 0.22728684135148283,
+      "mdd": 35.497492614911664,
+      "bh_mdd": 65.11363571504587,
+      "sharpe": -1.7819686853398746,
+      "exposure": 37.05179282868526,
+      "max_consec_loss": 10,
+      "avg_trade_return": -0.022827957147109054,
+      "fee_drag": 0.0045420622512645226,
+      "max_deal_dd": null
+    },
+    "suspicious": false,
+    "robustness": {
+      "grid": [
+        {
+          "params": "range_pct=7.5",
+          "oos_pf": 0.18346845462209602,
+          "oos_n_trades": 539
+        },
+        {
+          "params": "range_pct=10.0",
+          "oos_pf": 0.22728684135148283,
+          "oos_n_trades": 339
+        },
+        {
+          "params": "range_pct=12.5",
+          "oos_pf": 0.2867667281821054,
+          "oos_n_trades": 287
+        }
+      ],
+      "share_pf_ge_1": 0.0,
+      "n_pass": 0,
+      "n_total": 3,
+      "note": "diagnostic; verdict uses registered params only"
+    },
+    "group": "bot_templates",
+    "edition": "macro"
+  },
+  "n_rows": 175,
+  "title": "Week of 2026-12-18: 6 alive / 27 fading / 18 dead \u2014 what changed",
+  "markdown": "# Week of 2026-12-18: 6 alive / 27 fading / 18 dead \u2014 what changed\n\n- This run covers 175 strategy/asset/timeframe rows: 6 ALIVE, 27 FADING, 18 DEAD, 59 with too few trades.\n- 3 verdict(s) changed since the 2026-12-11 run.\n- Among rows with at least 30 out-of-sample trades, the highest was 14.24 (DCA bot (3Commas-style safety orders) (sostep2.5) on USO 1d); the lowest was 0.23 (Grid bot (Pionex-style spot grid) (range10-grid20) on SLV 1d).\n\n## Verdict changes\n- Bollinger breakout (20-2) on SLV 1d: FADING -> TOO FEW TRADES\n- Grid bot (Pionex-style spot grid) (range20-grid20) on USDJPY 1d: FADING -> TOO FEW TRADES\n- Grid bot (Pionex-style spot grid) (range20-grid20) on USO 1d: FADING -> ALIVE\n\nBiggest fee drag: 10.6% on Larry Williams volatility breakout (k0.5) on SLV 1d.\n\nThis digest restates numbers already published on the site; it is not investment advice.",
+  "html_body": "<ul><li>This run covers 175 strategy/asset/timeframe rows: 6 ALIVE, 27 FADING, 18 DEAD, 59 with too few trades.</li><li>3 verdict(s) changed since the 2026-12-11 run.</li><li>Among rows with at least 30 out-of-sample trades, the highest was 14.24 (DCA bot (3Commas-style safety orders) (sostep2.5) on USO 1d); the lowest was 0.23 (Grid bot (Pionex-style spot grid) (range10-grid20) on SLV 1d).</li></ul><h2>Verdict changes</h2><ul><li>Bollinger breakout (20-2) on SLV 1d: FADING &rarr; TOO FEW TRADES</li><li>Grid bot (Pionex-style spot grid) (range20-grid20) on USDJPY 1d: FADING &rarr; TOO FEW TRADES</li><li>Grid bot (Pionex-style spot grid) (range20-grid20) on USO 1d: FADING &rarr; ALIVE</li></ul><p><strong>Biggest fee drag:</strong> 10.6% on Larry Williams volatility breakout (k0.5) on SLV 1d.</p>"
+}

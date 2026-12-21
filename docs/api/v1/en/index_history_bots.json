@@ -142,5 +142,14 @@
     "too_few": 0.0,
     "decay_index": 0.5,
     "n": 24
+  },
+  {
+    "as_of": "2026-12-21",
+    "alive": 0.5,
+    "fading": 0.0,
+    "dead": 0.5,
+    "too_few": 0.0,
+    "decay_index": 0.5,
+    "n": 24
   }
 ]
